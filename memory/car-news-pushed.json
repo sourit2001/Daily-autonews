@@ -1,7 +1,5 @@
 {
   "pushedUrls": [
-    "https://www.d1ev.com/newsflash/315337",
-    "https://www.d1ev.com/newsflash/315334",
     "https://www.d1ev.com/newsflash/315326",
     "https://www.d1ev.com/news/shichang/315323",
     "https://www.d1ev.com/newsflash/315355",
@@ -1999,7 +1997,9 @@
     "https://www.d1ev.com/newsflash/317833",
     "https://www.d1ev.com/newsflash/317832",
     "https://www.d1ev.com/newsflash/317825",
-    "https://www.d1ev.com/newsflash/317824"
+    "https://www.d1ev.com/newsflash/317824",
+    "https://www.d1ev.com/newsflash/317863",
+    "https://www.d1ev.com/newsflash/317864"
   ],
   "newsHistory": [
     {
@@ -4923,7 +4923,19 @@
       "title": "王传福车展首站到仰望 亲笔签名503km/h极速超跑U9X",
       "source": "第一电动",
       "pushedAt": 1795877935671
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/317863",
+      "title": "长安汽车1-10月海外销量83万辆 全年预计突破100万辆",
+      "source": "第一电动",
+      "pushedAt": 1795904396324
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/317864",
+      "title": "汽车行业利润率跌至冰点 十万块车只赚1900元",
+      "source": "第一电动",
+      "pushedAt": 1795904396324
     }
   ],
-  "lastUpdated": "2026-11-28"
+  "lastUpdated": "2026-11-29"
 }
