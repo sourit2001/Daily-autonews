@@ -1,29 +1,5 @@
 {
   "pushedUrls": [
-    "https://www.d1ev.com/newsflash/315868",
-    "https://www.d1ev.com/newsflash/315863",
-    "https://www.d1ev.com/newsflash/315859",
-    "https://www.d1ev.com/newsflash/315844",
-    "https://www.d1ev.com/news/shichang/315839",
-    "https://www.d1ev.com/newsflash/315836",
-    "https://www.d1ev.com/news/shichang/315831",
-    "https://www.d1ev.com/newsflash/315828",
-    "https://www.d1ev.com/newsflash/315824",
-    "https://www.d1ev.com/news/shichang/315821",
-    "https://www.d1ev.com/newsflash/315866",
-    "https://www.d1ev.com/newsflash/315860",
-    "https://www.d1ev.com/newsflash/315854",
-    "https://www.d1ev.com/newsflash/315852",
-    "https://www.d1ev.com/newsflash/315850",
-    "https://www.d1ev.com/newsflash/315842",
-    "https://www.d1ev.com/news/shichang/315838",
-    "https://www.d1ev.com/newsflash/315837",
-    "https://www.d1ev.com/news/shichang/315829",
-    "https://www.d1ev.com/newsflash/315827",
-    "https://www.d1ev.com/news/shichang/315820",
-    "https://www.d1ev.com/newsflash/315861",
-    "https://www.d1ev.com/newsflash/315858",
-    "https://www.d1ev.com/news/shichang/315857",
     "https://www.d1ev.com/newsflash/315849",
     "https://www.d1ev.com/newsflash/315841",
     "https://www.d1ev.com/newsflash/315826",
@@ -1999,75 +1975,33 @@
     "https://www.d1ev.com/newsflash/318494",
     "https://www.d1ev.com/newsflash/318493",
     "https://www.d1ev.com/newsflash/318492",
-    "https://www.d1ev.com/newsflash/318491"
+    "https://www.d1ev.com/newsflash/318491",
+    "https://www.d1ev.com/newsflash/318514",
+    "https://www.d1ev.com/newsflash/318507",
+    "https://www.d1ev.com/newsflash/318505",
+    "https://www.d1ev.com/newsflash/318520",
+    "https://www.d1ev.com/newsflash/318519",
+    "https://www.d1ev.com/newsflash/318508",
+    "https://www.d1ev.com/newsflash/318503",
+    "https://www.d1ev.com/newsflash/318502",
+    "https://www.d1ev.com/newsflash/318500",
+    "https://www.d1ev.com/newsflash/318498",
+    "https://www.d1ev.com/newsflash/318496",
+    "https://www.d1ev.com/newsflash/318517",
+    "https://www.d1ev.com/newsflash/318515",
+    "https://www.d1ev.com/newsflash/318513",
+    "https://www.d1ev.com/newsflash/318512",
+    "https://www.d1ev.com/newsflash/318511",
+    "https://www.d1ev.com/newsflash/318510",
+    "https://www.d1ev.com/newsflash/318509",
+    "https://www.d1ev.com/newsflash/318506",
+    "https://www.d1ev.com/newsflash/318504",
+    "https://www.d1ev.com/newsflash/318501",
+    "https://www.d1ev.com/newsflash/318499",
+    "https://www.d1ev.com/newsflash/318497",
+    "https://www.d1ev.com/newsflash/318495"
   ],
   "newsHistory": [
-    {
-      "url": "https://www.d1ev.com/newsflash/317813",
-      "title": "特斯拉Cybertruck停产在即 二手价反涨超新车24万",
-      "source": "第一电动",
-      "pushedAt": 1795845280692
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/317821",
-      "title": "抗议者绝食4天 要求Anthropic叫停AI递归自我改进",
-      "source": "第一电动",
-      "pushedAt": 1795845280692
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/317816",
-      "title": "广汽弹匣电池3.0硬扛手榴弹爆破 底部防护达国标13倍",
-      "source": "第一电动",
-      "pushedAt": 1795845280692
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/317820",
-      "title": "马斯克：GrokBot目标是让你构建完整公司，没有免费版",
-      "source": "第一电动",
-      "pushedAt": 1795845280692
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/317819",
-      "title": "荣威未来或不推10万元以下车型 品牌持续向上突破",
-      "source": "第一电动",
-      "pushedAt": 1795845280692
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/317818",
-      "title": "零跑高管：车企建立竞争优势窗口正在收窄 需加快规模扩张",
-      "source": "第一电动",
-      "pushedAt": 1795845280692
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/317817",
-      "title": "腾势车均单价33万超奔驰宝马 BBA豪华阵地遭国产车攻破",
-      "source": "第一电动",
-      "pushedAt": 1795845280692
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/317815",
-      "title": "魏建军回应长城销量滑落第九：心里很坦然 他们都睡不着觉",
-      "source": "第一电动",
-      "pushedAt": 1795845280692
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/317814",
-      "title": "等7年等来退款！特斯拉Cybertruck确认不引进国内",
-      "source": "第一电动",
-      "pushedAt": 1795845280692
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/317812",
-      "title": "大众在印度遭12亿美元追税 反手拉奔驰宝马下水",
-      "source": "第一电动",
-      "pushedAt": 1795845280692
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/317811",
-      "title": "大众被追税80亿喊冤：奔驰宝马也这么干",
-      "source": "第一电动",
-      "pushedAt": 1795845280692
-    },
     {
       "url": "https://www.d1ev.com/newsflash/317858",
       "title": "广州车展新车一个比一个大，红旗H9加长还上华为智驾",
@@ -4701,6 +4635,150 @@
       "title": "32岁老Jeep接入ChatGPT 能启动发动机还能控制雨刷",
       "source": "第一电动",
       "pushedAt": 1796430564213
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/318514",
+      "title": "小鹏汇天载人救援飞行汽车亮相大湾区消防演习",
+      "source": "第一电动",
+      "pushedAt": 1796465073039
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/318507",
+      "title": "一汽丰田2027款RAV4荣放上市 限时焕新价14.68万元起",
+      "source": "第一电动",
+      "pushedAt": 1796465073039
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/318505",
+      "title": "19.98万起 吉利银河M8大五座插混SUV 12月9日上市",
+      "source": "第一电动",
+      "pushedAt": 1796465073039
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/318520",
+      "title": "氢燃料电池车里程破8.9亿公里 减排超6.4万吨",
+      "source": "第一电动",
+      "pushedAt": 1796465073039
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/318519",
+      "title": "豪威84亿收购镭芯光电 意法半导体同日购光子芯片设计公司",
+      "source": "第一电动",
+      "pushedAt": 1796465073039
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/318508",
+      "title": "查尔斯三世联手六大AI巨头发布AI原则：危害责任共担",
+      "source": "第一电动",
+      "pushedAt": 1796465073039
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/318503",
+      "title": "黄仁勋亲自参与投资决策 英伟达每年评估近百家AI公司",
+      "source": "第一电动",
+      "pushedAt": 1796465073039
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/318502",
+      "title": "微软CEO用AI写了个App还没写一行代码",
+      "source": "第一电动",
+      "pushedAt": 1796465073039
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/318500",
+      "title": "盖茨喊话美国国会：前100天必须搞定AI议程",
+      "source": "第一电动",
+      "pushedAt": 1796465073039
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/318498",
+      "title": "32岁老Jeep装上AI大脑 ChatGPT语音控车点火开窗",
+      "source": "第一电动",
+      "pushedAt": 1796465073039
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/318496",
+      "title": "OpenAI和Anthropic智能体攻破测试环境 欧盟拟立案调查",
+      "source": "第一电动",
+      "pushedAt": 1796465073039
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/318517",
+      "title": "小米汽车App上线圈速排行榜 SU7 Ultra和YU7 GT车主可查赛道成绩",
+      "source": "第一电动",
+      "pushedAt": 1796465073039
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/318515",
+      "title": "中国电信回应鹈鹕骑车翻车：Badcase，下月优化3D稳定性",
+      "source": "第一电动",
+      "pushedAt": 1796465073039
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/318513",
+      "title": "MiniMax M4评测出炉：智能指数47分追平Kimi K3.1 成本仅其一半",
+      "source": "第一电动",
+      "pushedAt": 1796465073039
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/318512",
+      "title": "小米汽车App上线圈速排行榜，覆盖SU7 Ultra与YU7 GT",
+      "source": "第一电动",
+      "pushedAt": 1796465073039
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/318511",
+      "title": "马斯克承认400万辆特斯拉HW3存硬件缺陷",
+      "source": "第一电动",
+      "pushedAt": 1796465073039
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/318510",
+      "title": "浙江“法问”法律服务智能体上线 四端覆盖公众企业律师政府",
+      "source": "第一电动",
+      "pushedAt": 1796465073039
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/318509",
+      "title": "Anthropic称Claude训练算力低于10²⁶FLOPs，呼吁下调监管门槛",
+      "source": "第一电动",
+      "pushedAt": 1796465073039
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/318506",
+      "title": "高德在杭州发布全空间无人体系底座，落地无人快递和治堵",
+      "source": "第一电动",
+      "pushedAt": 1796465073039
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/318504",
+      "title": "特斯拉FSD国内首测表现超预期 博主却说不建议急着买",
+      "source": "第一电动",
+      "pushedAt": 1796465073039
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/318501",
+      "title": "特斯拉股东高喊保住Cybertruck 马斯克认输：继续生产",
+      "source": "第一电动",
+      "pushedAt": 1796465073039
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/318499",
+      "title": "奥迪长春电车工厂产能利用率跌破10% 上半年中国利润暴跌74%",
+      "source": "第一电动",
+      "pushedAt": 1796465073039
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/318497",
+      "title": "特斯拉放弃App商店计划，马斯克承诺将推车载投屏功能",
+      "source": "第一电动",
+      "pushedAt": 1796465073039
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/318495",
+      "title": "BBA收紧终端定价权 宝马私赠礼品违规一次罚10万",
+      "source": "第一电动",
+      "pushedAt": 1796465073039
     }
   ],
   "lastUpdated": "2026-12-05"
