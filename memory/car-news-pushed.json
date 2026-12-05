@@ -1,10 +1,5 @@
 {
   "pushedUrls": [
-    "https://www.d1ev.com/news/qiye/315774",
-    "https://www.d1ev.com/newsflash/315771",
-    "https://www.d1ev.com/news/shichang/315768",
-    "https://www.d1ev.com/newsflash/315767",
-    "https://www.d1ev.com/news/shichang/315765",
     "https://www.d1ev.com/newsflash/315868",
     "https://www.d1ev.com/newsflash/315863",
     "https://www.d1ev.com/newsflash/315859",
@@ -1999,93 +1994,14 @@
     "https://www.d1ev.com/newsflash/318451",
     "https://www.d1ev.com/newsflash/318446",
     "https://www.d1ev.com/newsflash/318444",
-    "https://www.d1ev.com/newsflash/318443"
+    "https://www.d1ev.com/newsflash/318443",
+    "https://www.d1ev.com/newsflash/318490",
+    "https://www.d1ev.com/newsflash/318494",
+    "https://www.d1ev.com/newsflash/318493",
+    "https://www.d1ev.com/newsflash/318492",
+    "https://www.d1ev.com/newsflash/318491"
   ],
   "newsHistory": [
-    {
-      "url": "https://www.d1ev.com/newsflash/317809",
-      "title": "小鹏IRON人形机器人广州车展上岗 2027年下半年全球上市",
-      "source": "第一电动",
-      "pushedAt": 1795818432859
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/317807",
-      "title": "2026广州车展：宝马新世代i3上市24.99万起，BBA降价反击",
-      "source": "第一电动",
-      "pushedAt": 1795818432859
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/317806",
-      "title": "魏牌高山右舵版香港上市 四季度登陆澳洲",
-      "source": "第一电动",
-      "pushedAt": 1795818432859
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/317803",
-      "title": "恒大汽车被联交所决定取消上市地位 仅剩7名员工",
-      "source": "第一电动",
-      "pushedAt": 1795818432859
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/317808",
-      "title": "广汽弹匣电池3.0硬核测试：手榴弹炸车底不起火",
-      "source": "第一电动",
-      "pushedAt": 1795818432859
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/317802",
-      "title": "广汽自营充电站达2563座 2030年要建十万充电终端",
-      "source": "第一电动",
-      "pushedAt": 1795818432859
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/317801",
-      "title": "韩国考生用AI作弊激增，学校疯抢金属探测器仍缺货",
-      "source": "第一电动",
-      "pushedAt": 1795818432859
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/317800",
-      "title": "千里科技锁定两三家头部车企，吉利成智驾合作标杆客户",
-      "source": "第一电动",
-      "pushedAt": 1795818432859
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/317799",
-      "title": "大众11月在华新能源交付3.2万辆 接近去年同期5倍",
-      "source": "第一电动",
-      "pushedAt": 1795818432859
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/317798",
-      "title": "美团王兴：与微信AI合作按计划推进，明年AI资本开支将低于今年",
-      "source": "第一电动",
-      "pushedAt": 1795818432859
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/317810",
-      "title": "仰望鼎曜限量版国内208万海外更贵，2027年开启全球交付",
-      "source": "第一电动",
-      "pushedAt": 1795818432859
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/317805",
-      "title": "埃安2026年C端占比达81% 销量逆市涨56%重上40万辆",
-      "source": "第一电动",
-      "pushedAt": 1795818432859
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/317804",
-      "title": "李斌：换电网络不是越开放越好 吉利正开发换电车型",
-      "source": "第一电动",
-      "pushedAt": 1795818432859
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/317797",
-      "title": "小米推送OTA 1.20：iPhone数字钥匙上线，辅助驾驶更名全域领航",
-      "source": "第一电动",
-      "pushedAt": 1795818432859
-    },
     {
       "url": "https://www.d1ev.com/newsflash/317813",
       "title": "特斯拉Cybertruck停产在即 二手价反涨超新车24万",
@@ -4755,6 +4671,36 @@
       "title": "前10月车市少卖430万辆 燃油车跌掉七成窟窿",
       "source": "第一电动",
       "pushedAt": 1796402613943
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/318490",
+      "title": "OpenAI上市前改KPI：不看用户数只盯营收",
+      "source": "第一电动",
+      "pushedAt": 1796430564213
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/318494",
+      "title": "Anthropic联创：单靠预训练损失防不住AI风险，强化学习可绕过",
+      "source": "第一电动",
+      "pushedAt": 1796430564213
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/318493",
+      "title": "YouTube宣布AI生成音乐无法获得平台订阅收入分成",
+      "source": "第一电动",
+      "pushedAt": 1796430564213
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/318492",
+      "title": "特斯拉FSD V14推送实测：车控丝滑博弈强 但违章走错道仍不少",
+      "source": "第一电动",
+      "pushedAt": 1796430564213
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/318491",
+      "title": "32岁老Jeep接入ChatGPT 能启动发动机还能控制雨刷",
+      "source": "第一电动",
+      "pushedAt": 1796430564213
     }
   ],
   "lastUpdated": "2026-12-05"
