@@ -1,13 +1,5 @@
 {
   "pushedUrls": [
-    "https://www.d1ev.com/news/shichang/315853",
-    "https://www.d1ev.com/newsflash/315851",
-    "https://www.d1ev.com/newsflash/315848",
-    "https://www.d1ev.com/newsflash/315847",
-    "https://www.d1ev.com/newsflash/315846",
-    "https://www.d1ev.com/newsflash/315845",
-    "https://www.d1ev.com/newsflash/315843",
-    "https://www.d1ev.com/newsflash/315840",
     "https://www.d1ev.com/news/shichang/315835",
     "https://www.d1ev.com/news/shichang/315834",
     "https://www.d1ev.com/news/shichang/315833",
@@ -1999,21 +1991,17 @@
     "https://www.d1ev.com/newsflash/318526",
     "https://www.d1ev.com/newsflash/318525",
     "https://www.d1ev.com/newsflash/318524",
-    "https://www.d1ev.com/newsflash/318522"
+    "https://www.d1ev.com/newsflash/318522",
+    "https://www.d1ev.com/newsflash/318534",
+    "https://www.d1ev.com/newsflash/318532",
+    "https://www.d1ev.com/newsflash/318530",
+    "https://www.d1ev.com/newsflash/318537",
+    "https://www.d1ev.com/newsflash/318536",
+    "https://www.d1ev.com/newsflash/318535",
+    "https://www.d1ev.com/newsflash/318533",
+    "https://www.d1ev.com/newsflash/318531"
   ],
   "newsHistory": [
-    {
-      "url": "https://www.d1ev.com/newsflash/317863",
-      "title": "长安汽车1-10月海外销量83万辆 全年预计突破100万辆",
-      "source": "第一电动",
-      "pushedAt": 1795904396324
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/317864",
-      "title": "汽车行业利润率跌至冰点 十万块车只赚1900元",
-      "source": "第一电动",
-      "pushedAt": 1795904396324
-    },
     {
       "url": "https://www.d1ev.com/newsflash/317879",
       "title": "爱玛电动车加入鸿图计划 将规模化搭载开源鸿蒙系统",
@@ -4587,6 +4575,54 @@
       "title": "二代蓝山首批用户画像公布 超八成选巅峰版/北京订单最多",
       "source": "第一电动",
       "pushedAt": 1796500096897
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/318534",
+      "title": "特斯拉移动餐厅将进驻超级充电站，充电时能吃千兆汉堡",
+      "source": "第一电动",
+      "pushedAt": 1796520252080
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/318532",
+      "title": "OpenAI和Anthropic发现加密算法底层漏洞，已上报美国政府",
+      "source": "第一电动",
+      "pushedAt": 1796520252080
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/318530",
+      "title": "特斯拉AI4芯片性能还远没榨干？马斯克称FSD效率一年提升十倍",
+      "source": "第一电动",
+      "pushedAt": 1796520252080
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/318537",
+      "title": "奥迪拟40亿美元在美建厂 大众内部起争执",
+      "source": "第一电动",
+      "pushedAt": 1796520252080
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/318536",
+      "title": "NHTSA驳回特斯拉意外加速召回申请 涉及220万辆车",
+      "source": "第一电动",
+      "pushedAt": 1796520252080
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/318535",
+      "title": "特斯拉Model YL涨价2000美元 Cybertruck定金翻四倍",
+      "source": "第一电动",
+      "pushedAt": 1796520252080
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/318533",
+      "title": "NHTSA驳回特斯拉突然加速召回请愿 称事故多为司机踩错踏板",
+      "source": "第一电动",
+      "pushedAt": 1796520252080
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/318531",
+      "title": "中国造凌渡GTS登陆墨西哥 起售价约27万元",
+      "source": "第一电动",
+      "pushedAt": 1796520252080
     }
   ],
   "lastUpdated": "2026-12-06"
