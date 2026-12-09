@@ -1,27 +1,5 @@
 {
   "pushedUrls": [
-    "https://www.d1ev.com/newsflash/316121",
-    "https://www.d1ev.com/newsflash/316120",
-    "https://www.d1ev.com/newsflash/316118",
-    "https://www.d1ev.com/newsflash/316115",
-    "https://www.d1ev.com/newsflash/316110",
-    "https://www.d1ev.com/carnews/xinche/316107",
-    "https://www.d1ev.com/carnews/xinche/316106",
-    "https://www.d1ev.com/newsflash/316122",
-    "https://www.d1ev.com/newsflash/316114",
-    "https://www.d1ev.com/news/shichang/316119",
-    "https://www.d1ev.com/newsflash/316124",
-    "https://www.d1ev.com/newsflash/316123",
-    "https://www.d1ev.com/newsflash/316117",
-    "https://www.d1ev.com/newsflash/316116",
-    "https://www.d1ev.com/newsflash/316112",
-    "https://www.d1ev.com/carnews/xinche/316111",
-    "https://www.d1ev.com/newsflash/316109",
-    "https://www.d1ev.com/newsflash/316108",
-    "https://www.d1ev.com/newsflash/316157",
-    "https://www.d1ev.com/newsflash/316153",
-    "https://www.d1ev.com/newsflash/316152",
-    "https://www.d1ev.com/newsflash/316151",
     "https://www.d1ev.com/newsflash/316150",
     "https://www.d1ev.com/newsflash/316149",
     "https://www.d1ev.com/newsflash/316148",
@@ -1999,7 +1977,29 @@
     "https://www.d1ev.com/newsflash/318714",
     "https://www.d1ev.com/newsflash/318711",
     "https://www.d1ev.com/newsflash/318707",
-    "https://www.d1ev.com/newsflash/318706"
+    "https://www.d1ev.com/newsflash/318706",
+    "https://www.d1ev.com/newsflash/318774",
+    "https://www.d1ev.com/newsflash/318773",
+    "https://www.d1ev.com/newsflash/318769",
+    "https://www.d1ev.com/newsflash/318768",
+    "https://www.d1ev.com/newsflash/318764",
+    "https://www.d1ev.com/newsflash/318761",
+    "https://www.d1ev.com/newsflash/318757",
+    "https://www.d1ev.com/newsflash/318771",
+    "https://www.d1ev.com/newsflash/318758",
+    "https://www.d1ev.com/newsflash/318776",
+    "https://www.d1ev.com/newsflash/318775",
+    "https://www.d1ev.com/newsflash/318772",
+    "https://www.d1ev.com/newsflash/318770",
+    "https://www.d1ev.com/newsflash/318767",
+    "https://www.d1ev.com/newsflash/318766",
+    "https://www.d1ev.com/newsflash/318765",
+    "https://www.d1ev.com/newsflash/318763",
+    "https://www.d1ev.com/newsflash/318762",
+    "https://www.d1ev.com/newsflash/318760",
+    "https://www.d1ev.com/newsflash/318759",
+    "https://www.d1ev.com/newsflash/318756",
+    "https://www.d1ev.com/newsflash/318755"
   ],
   "newsHistory": [
     {
@@ -4533,7 +4533,139 @@
       "title": "特斯拉中国区原总经理孔艳双正式执掌小米汽车零售运营",
       "source": "第一电动",
       "pushedAt": 1796734163842
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/318774",
+      "title": "苹果AI视频模型FastFrames发布，交互延迟最低14毫秒",
+      "source": "第一电动",
+      "pushedAt": 1796776334994
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/318773",
+      "title": "OpenAI智能体有了专属邮箱，可直接邮件派活",
+      "source": "第一电动",
+      "pushedAt": 1796776334994
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/318769",
+      "title": "OpenAI用AI发现Windows严重漏洞 攻击者无需登录即可远程执行代码",
+      "source": "第一电动",
+      "pushedAt": 1796776334994
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/318768",
+      "title": "微软呼吁2027年立法划定AI安全边界",
+      "source": "第一电动",
+      "pushedAt": 1796776334994
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/318764",
+      "title": "Suno支持YouTube限制AI音乐分成 用户怒批背弃创作者",
+      "source": "第一电动",
+      "pushedAt": 1796776334994
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/318761",
+      "title": "理想明确L2阶段高阶智驾不收费，多家车企收费策略现分歧",
+      "source": "第一电动",
+      "pushedAt": 1796776334994
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/318757",
+      "title": "AMD高管：不是所有AI智能体都要上云，本地能省20%-40%Token成本",
+      "source": "第一电动",
+      "pushedAt": 1796776334994
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/318771",
+      "title": "前11月集成电路出口额2.61万亿元 同比翻倍",
+      "source": "第一电动",
+      "pushedAt": 1796776334994
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/318758",
+      "title": "右舵智界V9现身工厂，或为海外版旗舰MPV",
+      "source": "第一电动",
+      "pushedAt": 1796776334994
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/318776",
+      "title": "大众拟裁1.5万德国员工 人均成本约169万元",
+      "source": "第一电动",
+      "pushedAt": 1796776334994
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/318775",
+      "title": "奔驰AMG首款纯电C级发布 680马力2.7秒破百",
+      "source": "第一电动",
+      "pushedAt": 1796776334994
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/318772",
+      "title": "奥迪德国再裁1.25万人 员工薪酬或减三成",
+      "source": "第一电动",
+      "pushedAt": 1796776334994
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/318770",
+      "title": "已卖车仍收精准召回诈骗短信 特斯拉回应：不实信息",
+      "source": "第一电动",
+      "pushedAt": 1796776334994
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/318767",
+      "title": "Anthropic禁止用Claude研究加密漏洞，安全专家也不例外",
+      "source": "第一电动",
+      "pushedAt": 1796776334994
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/318766",
+      "title": "11月燃油车零售暴跌48% 混动逆势增长36%",
+      "source": "第一电动",
+      "pushedAt": 1796776334994
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/318765",
+      "title": "鸿蒙智行11月辅助驾驶活跃用户超95% 城区领航里程逼近高速",
+      "source": "第一电动",
+      "pushedAt": 1796776334994
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/318763",
+      "title": "11月28款车型批发销量破两万，小米澎程N90达20038辆",
+      "source": "第一电动",
+      "pushedAt": 1796776334994
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/318762",
+      "title": "蔚来G317川藏北线贯通，98条加电风景线直达拉萨",
+      "source": "第一电动",
+      "pushedAt": 1796776334994
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/318760",
+      "title": "雷军力荐小米澎程N70滑雪神器 后备厢能装38个行李箱",
+      "source": "第一电动",
+      "pushedAt": 1796776334994
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/318759",
+      "title": "比亚迪百万员工全员缴纳五险一金 2025年社保费超200亿元",
+      "source": "第一电动",
+      "pushedAt": 1796776334994
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/318756",
+      "title": "小米澎程11月交付超3万辆 包揽增程车销量冠亚军",
+      "source": "第一电动",
+      "pushedAt": 1796776334994
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/318755",
+      "title": "宇瞳光学8M ADAS镜头已向部分客户量产交付",
+      "source": "第一电动",
+      "pushedAt": 1796776334994
     }
   ],
-  "lastUpdated": "2026-12-08"
+  "lastUpdated": "2026-12-09"
 }
