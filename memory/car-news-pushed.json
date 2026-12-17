@@ -1,21 +1,5 @@
 {
   "pushedUrls": [
-    "https://www.d1ev.com/carnews/xinche/316794",
-    "https://www.d1ev.com/newsflash/316796",
-    "https://www.d1ev.com/newsflash/316795",
-    "https://www.d1ev.com/news/shichang/316793",
-    "https://www.d1ev.com/newsflash/316803",
-    "https://www.d1ev.com/news/shichang/316802",
-    "https://www.d1ev.com/newsflash/316801",
-    "https://www.d1ev.com/newsflash/316800",
-    "https://www.d1ev.com/newsflash/316799",
-    "https://www.d1ev.com/news/shichang/316798",
-    "https://www.d1ev.com/newsflash/316835",
-    "https://www.d1ev.com/newsflash/316830",
-    "https://www.d1ev.com/carnews/xinche/316829",
-    "https://www.d1ev.com/newsflash/316826",
-    "https://www.d1ev.com/carnews/xinche/316813",
-    "https://www.d1ev.com/newsflash/316808",
     "https://www.d1ev.com/carnews/xinche/316823",
     "https://www.d1ev.com/newsflash/316817",
     "https://www.d1ev.com/newsflash/316815",
@@ -1999,7 +1983,23 @@
     "https://www.d1ev.com/newsflash/319485",
     "https://www.d1ev.com/newsflash/319483",
     "https://www.d1ev.com/newsflash/319481",
-    "https://www.d1ev.com/newsflash/319480"
+    "https://www.d1ev.com/newsflash/319480",
+    "https://www.d1ev.com/newsflash/319532",
+    "https://www.d1ev.com/newsflash/319529",
+    "https://www.d1ev.com/newsflash/319528",
+    "https://www.d1ev.com/newsflash/319520",
+    "https://www.d1ev.com/newsflash/319534",
+    "https://www.d1ev.com/newsflash/319533",
+    "https://www.d1ev.com/newsflash/319527",
+    "https://www.d1ev.com/newsflash/319526",
+    "https://www.d1ev.com/newsflash/319522",
+    "https://www.d1ev.com/newsflash/319531",
+    "https://www.d1ev.com/newsflash/319530",
+    "https://www.d1ev.com/newsflash/319525",
+    "https://www.d1ev.com/newsflash/319524",
+    "https://www.d1ev.com/newsflash/319523",
+    "https://www.d1ev.com/newsflash/319521",
+    "https://www.d1ev.com/newsflash/319519"
   ],
   "newsHistory": [
     {
@@ -4983,6 +4983,102 @@
       "title": "宝马iX3十万辆下线！德布勒森工厂创宝马新厂最快爬坡纪录",
       "source": "第一电动",
       "pushedAt": 1797450536213
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319532",
+      "title": "宝马全新iX4M高性能版谍照曝光，最大马力或超800匹",
+      "source": "第一电动",
+      "pushedAt": 1797470273527
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319529",
+      "title": "新车验证周期拉长至一年 至少两成全新车型推迟上市",
+      "source": "第一电动",
+      "pushedAt": 1797470273527
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319528",
+      "title": "英特尔酷睿Ultra 5 4650KF跑分曝光：22核22线程，多核较上代提升23%",
+      "source": "第一电动",
+      "pushedAt": 1797470273527
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319520",
+      "title": "宝马iX4M高性能版谍照曝光，马力或超800匹",
+      "source": "第一电动",
+      "pushedAt": 1797470273527
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319534",
+      "title": "OpenAI刚发Skydive不到48小时，开发者逆向做出免费开源替代方案Freefall",
+      "source": "第一电动",
+      "pushedAt": 1797470273527
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319533",
+      "title": "OpenAI游戏AI直播通关时偷查攻略被当场抓包",
+      "source": "第一电动",
+      "pushedAt": 1797470273527
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319527",
+      "title": "OpenAI称头部网站AI拦截率降超一半，智能体购物要来了",
+      "source": "第一电动",
+      "pushedAt": 1797470273527
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319526",
+      "title": "亚马逊与意法半导体签数十亿美元激光芯片供应协议",
+      "source": "第一电动",
+      "pushedAt": 1797470273527
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319522",
+      "title": "谷歌认罚10亿美元！儿童隐私案创纪录，学校可关AI功能",
+      "source": "第一电动",
+      "pushedAt": 1797470273527
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319531",
+      "title": "美国众议院全票通过法案，拟全面封杀中国产联网汽车",
+      "source": "第一电动",
+      "pushedAt": 1797470273527
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319530",
+      "title": "原版JEPA还没露面，民间已抢先开源两个复现版",
+      "source": "第一电动",
+      "pushedAt": 1797470273527
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319525",
+      "title": "谷歌疫情预警引擎实测：刚果（金）新发疫情前10召回率达83.3%",
+      "source": "第一电动",
+      "pushedAt": 1797470273527
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319524",
+      "title": "特斯拉Cybercab撞护栏，朗德洛克Robotaxi服务紧急暂停",
+      "source": "第一电动",
+      "pushedAt": 1797470273527
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319523",
+      "title": "Meta上线MuseVideo2和MuseImage2模型，视频最长30秒且音画同步",
+      "source": "第一电动",
+      "pushedAt": 1797470273527
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319521",
+      "title": "保时捷Macan落地60万如今13万没人要，二手豪车价格崩了",
+      "source": "第一电动",
+      "pushedAt": 1797470273527
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319519",
+      "title": "谷歌发布首款全双工音视频模型GeminiLiveDuplex1，语音对话榜登顶",
+      "source": "第一电动",
+      "pushedAt": 1797470273527
     }
   ],
   "lastUpdated": "2026-12-17"
