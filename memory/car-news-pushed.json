@@ -1,9 +1,5 @@
 {
   "pushedUrls": [
-    "https://www.d1ev.com/newsflash/316865",
-    "https://www.d1ev.com/newsflash/316864",
-    "https://www.d1ev.com/newsflash/316940",
-    "https://www.d1ev.com/newsflash/316936",
     "https://www.d1ev.com/news/shichang/316930",
     "https://www.d1ev.com/news/shichang/316929",
     "https://www.d1ev.com/carnews/xinche/316925",
@@ -1999,7 +1995,11 @@
     "https://www.d1ev.com/newsflash/319572",
     "https://www.d1ev.com/newsflash/319571",
     "https://www.d1ev.com/newsflash/319569",
-    "https://www.d1ev.com/newsflash/319568"
+    "https://www.d1ev.com/newsflash/319568",
+    "https://www.d1ev.com/newsflash/319611",
+    "https://www.d1ev.com/newsflash/319612",
+    "https://www.d1ev.com/newsflash/319610",
+    "https://www.d1ev.com/newsflash/319609"
   ],
   "newsHistory": [
     {
@@ -5223,7 +5223,31 @@
       "title": "美参议院通过法案 拟将中国汽车挡在门外至少到2042年",
       "source": "第一电动",
       "pushedAt": 1797519675821
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319611",
+      "title": "摩根大通给1.1万顾问每人配25个AI智能体",
+      "source": "第一电动",
+      "pushedAt": 1797538420785
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319612",
+      "title": "DeepSeek上线语音助手：四种音色可选，接入苹果灵动岛和小米超级岛",
+      "source": "第一电动",
+      "pushedAt": 1797538420785
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319610",
+      "title": "GPT-6.3Astra能直接解析马赛克，1分51秒还原文字信息",
+      "source": "第一电动",
+      "pushedAt": 1797538420785
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319609",
+      "title": "2030年中国算力用电将达8000亿千瓦时，相当于8个三峡电站年发电量",
+      "source": "第一电动",
+      "pushedAt": 1797538420785
     }
   ],
-  "lastUpdated": "2026-12-17"
+  "lastUpdated": "2026-12-18"
 }
