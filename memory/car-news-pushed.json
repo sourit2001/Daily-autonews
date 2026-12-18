@@ -1,9 +1,5 @@
 {
   "pushedUrls": [
-    "https://www.d1ev.com/news/shichang/316930",
-    "https://www.d1ev.com/news/shichang/316929",
-    "https://www.d1ev.com/carnews/xinche/316925",
-    "https://www.d1ev.com/newsflash/316923",
     "https://www.d1ev.com/newsflash/316921",
     "https://www.d1ev.com/newsflash/316920",
     "https://www.d1ev.com/newsflash/316915",
@@ -1999,309 +1995,13 @@
     "https://www.d1ev.com/newsflash/319611",
     "https://www.d1ev.com/newsflash/319612",
     "https://www.d1ev.com/newsflash/319610",
-    "https://www.d1ev.com/newsflash/319609"
+    "https://www.d1ev.com/newsflash/319609",
+    "https://www.d1ev.com/newsflash/319615",
+    "https://www.d1ev.com/newsflash/319616",
+    "https://www.d1ev.com/newsflash/319614",
+    "https://www.d1ev.com/newsflash/319613"
   ],
   "newsHistory": [
-    {
-      "url": "https://www.d1ev.com/newsflash/318996",
-      "title": "奔驰纯电E级路试谍照曝光 双门把手方案并存",
-      "source": "第一电动",
-      "pushedAt": 1796951010705
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/318993",
-      "title": "OpenAI扩招IPO筹备团队 目标2027年上市",
-      "source": "第一电动",
-      "pushedAt": 1796951010705
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/318992",
-      "title": "奥迪纯电Q7 e-tron谍照曝光 2027年末亮相",
-      "source": "第一电动",
-      "pushedAt": 1796951010705
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/318984",
-      "title": "华境S五座版12月18日上市 标配华为乾崑智驾ADS5Pro",
-      "source": "第一电动",
-      "pushedAt": 1796951010705
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/318980",
-      "title": "玛莎拉蒂联手鸿蒙智行造纯电新车 2027年见",
-      "source": "第一电动",
-      "pushedAt": 1796951010705
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/318978",
-      "title": "鸿蒙智行尊界SUV外观曝光 余承东称明年2、3月上市",
-      "source": "第一电动",
-      "pushedAt": 1796951010705
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/318970",
-      "title": "比亚迪全新皮卡Mako灰鲭鲨亮相 承载式车身配后轮独立悬架",
-      "source": "第一电动",
-      "pushedAt": 1796951010705
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/318967",
-      "title": "20.98万带激光雷达！北京越野BJ40增程智驾版上市，城市领航终身免费用",
-      "source": "第一电动",
-      "pushedAt": 1796951010705
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/318962",
-      "title": "华境S五座版12月18日上市 标配华为乾崑与宁德时代电芯",
-      "source": "第一电动",
-      "pushedAt": 1796951010705
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/318960",
-      "title": "火山引擎否认要求客户二选一：Seedance3.0无首发权无折扣",
-      "source": "第一电动",
-      "pushedAt": 1796951010705
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/318959",
-      "title": "20.98万带激光雷达！北京越野BJ40增程新版上市 智驾终身免费",
-      "source": "第一电动",
-      "pushedAt": 1796951010705
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/318957",
-      "title": "新款比亚迪海豚谍照曝光 造型更运动或配无框车门",
-      "source": "第一电动",
-      "pushedAt": 1796951010705
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/318999",
-      "title": "本田换帅！49岁工程师接任社长，力挽电动汽车业务困局",
-      "source": "第一电动",
-      "pushedAt": 1796951010705
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/318998",
-      "title": "谷歌14年老将因担忧AI发展速度辞职",
-      "source": "第一电动",
-      "pushedAt": 1796951010705
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/318995",
-      "title": "每卖一辆亏57万！哈雷电动摩托品牌LiveWire申请破产",
-      "source": "第一电动",
-      "pushedAt": 1796951010705
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/318990",
-      "title": "宝马第六代电池发布：大圆柱电芯能量密度765Wh/L",
-      "source": "第一电动",
-      "pushedAt": 1796951010705
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/318989",
-      "title": "Claude Duet主动式AI智能体全球开放，订阅用户免费用",
-      "source": "第一电动",
-      "pushedAt": 1796951010705
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/318987",
-      "title": "Siri联合创始人牵头制定AI购物代理开放协议",
-      "source": "第一电动",
-      "pushedAt": 1796951010705
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/318979",
-      "title": "Kimi将发首款Flash模型：能用国产芯片推理，目标对标DeepSeek",
-      "source": "第一电动",
-      "pushedAt": 1796951010705
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/318973",
-      "title": "雷诺阿根廷和雷诺韩国将经销吉利新能源车",
-      "source": "第一电动",
-      "pushedAt": 1796951010705
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/318971",
-      "title": "人民日报谈智驾收费：让用户觉得值 别搞成电视会员乱象",
-      "source": "第一电动",
-      "pushedAt": 1796951010705
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/318968",
-      "title": "传祺向往S7 PHEV推送OTA 7.0 智驾升级Momenta R7世界模型",
-      "source": "第一电动",
-      "pushedAt": 1796951010705
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/318964",
-      "title": "保时捷发布Mission S超跑，前高管泼冷水：AI时代谁还买驾驶乐趣",
-      "source": "第一电动",
-      "pushedAt": 1796951010705
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/318961",
-      "title": "Meta旗下AI智能体应用Muse登陆香港市场",
-      "source": "第一电动",
-      "pushedAt": 1796951010705
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/318956",
-      "title": "陈震提问界M9 Ultimate，花1.5万买断华为智驾",
-      "source": "第一电动",
-      "pushedAt": 1796951010705
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/318953",
-      "title": "滴滴自动驾驶品牌升级 中文名沃芽正式启用",
-      "source": "第一电动",
-      "pushedAt": 1796951010705
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/318951",
-      "title": "11月新能源车销量占比66.4% 出口同比增86.9%",
-      "source": "第一电动",
-      "pushedAt": 1796951010705
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/318952",
-      "title": "萤火虫12月11日办发光大会 将展全球限量3台特别版车型",
-      "source": "第一电动",
-      "pushedAt": 1796951010705
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319000",
-      "title": "通用汽车新专利：让车串着停，被堵了自动挪车",
-      "source": "第一电动",
-      "pushedAt": 1796951010705
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/318997",
-      "title": "玛莎拉蒂纯电车型将挂尊界标 百年豪车与中国新势力合作",
-      "source": "第一电动",
-      "pushedAt": 1796951010705
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/318994",
-      "title": "谷歌Gemini新增记忆能力 智能家居助手能记住Wi-Fi密码了",
-      "source": "第一电动",
-      "pushedAt": 1796951010705
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/318991",
-      "title": "Meta推大脑解码器，看片就能还原你看到的画面和声音",
-      "source": "第一电动",
-      "pushedAt": 1796951010705
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/318988",
-      "title": "谷歌发布Gemini语音转文字模型 实时转写拿下榜单第一",
-      "source": "第一电动",
-      "pushedAt": 1796951010705
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/318986",
-      "title": "亚马逊2027年推Alexa新移动设备 曾手机项目暴死",
-      "source": "第一电动",
-      "pushedAt": 1796951010705
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/318985",
-      "title": "玛莎拉蒂联手江淮引望鸿蒙智行 首款合作车型2028年推出",
-      "source": "第一电动",
-      "pushedAt": 1796951010705
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/318983",
-      "title": "享界G9累计交付破万台 成交均价超50万元",
-      "source": "第一电动",
-      "pushedAt": 1796951010705
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/318982",
-      "title": "玛莎拉蒂全新Levante 2028年推出 搭载V6混动系统",
-      "source": "第一电动",
-      "pushedAt": 1796951010705
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/318981",
-      "title": "玛莎拉蒂联手鸿蒙智行江淮引望 尊界品牌将产玛莎拉蒂主导设计车型",
-      "source": "第一电动",
-      "pushedAt": 1796951010705
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/318977",
-      "title": "33.98万起！智己LS9标配即满配，三电机3.9秒破百",
-      "source": "第一电动",
-      "pushedAt": 1796951010705
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/318976",
-      "title": "通义千问Qwen-SVG技术实现一份SVG文件生成图像视频文字和音频",
-      "source": "第一电动",
-      "pushedAt": 1796951010705
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/318975",
-      "title": "车顶秒变无人机停机坪！比亚迪唐新玩法：25km/h内可起降 2万选四驱",
-      "source": "第一电动",
-      "pushedAt": 1796951010705
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/318972",
-      "title": "玛莎拉蒂品牌日定档12月10日 有望公布与尊界合作消息",
-      "source": "第一电动",
-      "pushedAt": 1796951010705
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/318969",
-      "title": "德国百万粉车评人试驾理想L8泪洒当场：西方汽车制造业要终结了吗",
-      "source": "第一电动",
-      "pushedAt": 1796951010705
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/318966",
-      "title": "微软OneNote大更新：默认字体换Aptos，Copilot可跨笔记整合信息",
-      "source": "第一电动",
-      "pushedAt": 1796951010705
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/318965",
-      "title": "小鹏GX不到7个月交付破4万台，机器人感知创始人成第4万位车主",
-      "source": "第一电动",
-      "pushedAt": 1796951010705
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/318963",
-      "title": "蔚来全国第10000座充换电站投运 换电站达4346座",
-      "source": "第一电动",
-      "pushedAt": 1796951010705
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/318958",
-      "title": "Rivian联手Uber推无人出租车D2 2028年投运",
-      "source": "第一电动",
-      "pushedAt": 1796951010705
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/318955",
-      "title": "谷歌开放Gemini 4第三方调用 试点持续至2027年",
-      "source": "第一电动",
-      "pushedAt": 1796951010705
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/318954",
-      "title": "谷歌Gemini4升级Notebook，幻觉减少93%回答速度提升13%",
-      "source": "第一电动",
-      "pushedAt": 1796951010705
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/318950",
-      "title": "小米汽车两项技术获中国质量协会质量技术奖三等奖",
-      "source": "第一电动",
-      "pushedAt": 1796951010705
-    },
     {
       "url": "https://www.d1ev.com/newsflash/319070",
       "title": "可灵AI 4.5预览版内测曝光 单次可直出45秒画面",
@@ -5247,6 +4947,30 @@
       "title": "2030年中国算力用电将达8000亿千瓦时，相当于8个三峡电站年发电量",
       "source": "第一电动",
       "pushedAt": 1797538420785
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319615",
+      "title": "谷歌为抢儿童用户推AI聊天机器人，被罚10亿美元",
+      "source": "第一电动",
+      "pushedAt": 1797556156538
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319616",
+      "title": "吉利借沃尔沃欧洲工厂造车，银河中国星要来了",
+      "source": "第一电动",
+      "pushedAt": 1797556156538
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319614",
+      "title": "英伟达承诺维持HuggingFace中立性：绝不辜负1800万用户信任",
+      "source": "第一电动",
+      "pushedAt": 1797556156538
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319613",
+      "title": "谷歌联手英伟达苹果英特尔，Gemma4端侧推理全面提速",
+      "source": "第一电动",
+      "pushedAt": 1797556156538
     }
   ],
   "lastUpdated": "2026-12-18"
