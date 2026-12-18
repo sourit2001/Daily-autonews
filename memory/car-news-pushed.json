@@ -1,44 +1,5 @@
 {
   "pushedUrls": [
-    "https://www.d1ev.com/newsflash/316921",
-    "https://www.d1ev.com/newsflash/316920",
-    "https://www.d1ev.com/newsflash/316915",
-    "https://www.d1ev.com/newsflash/316941",
-    "https://www.d1ev.com/newsflash/316938",
-    "https://www.d1ev.com/newsflash/316937",
-    "https://www.d1ev.com/newsflash/316934",
-    "https://www.d1ev.com/newsflash/316932",
-    "https://www.d1ev.com/newsflash/316931",
-    "https://www.d1ev.com/newsflash/316928",
-    "https://www.d1ev.com/newsflash/316927",
-    "https://www.d1ev.com/newsflash/316919",
-    "https://www.d1ev.com/newsflash/316917",
-    "https://www.d1ev.com/newsflash/316916",
-    "https://www.d1ev.com/newsflash/316924",
-    "https://www.d1ev.com/newsflash/316914",
-    "https://www.d1ev.com/newsflash/316939",
-    "https://www.d1ev.com/newsflash/316935",
-    "https://www.d1ev.com/news/shichang/316933",
-    "https://www.d1ev.com/carnews/xinche/316926",
-    "https://www.d1ev.com/newsflash/316922",
-    "https://www.d1ev.com/newsflash/316918",
-    "https://www.d1ev.com/newsflash/316942",
-    "https://www.d1ev.com/newsflash/316966",
-    "https://www.d1ev.com/newsflash/316965",
-    "https://www.d1ev.com/newsflash/316963",
-    "https://www.d1ev.com/news/shichang/316957",
-    "https://www.d1ev.com/newsflash/316955",
-    "https://www.d1ev.com/newsflash/316954",
-    "https://www.d1ev.com/newsflash/316948",
-    "https://www.d1ev.com/carnews/xinche/316946",
-    "https://www.d1ev.com/carnews/xinche/316945",
-    "https://www.d1ev.com/newsflash/316944",
-    "https://www.d1ev.com/newsflash/316973",
-    "https://www.d1ev.com/newsflash/316972",
-    "https://www.d1ev.com/newsflash/316969",
-    "https://www.d1ev.com/newsflash/316968",
-    "https://www.d1ev.com/newsflash/316961",
-    "https://www.d1ev.com/newsflash/316953",
     "https://www.d1ev.com/news/shichang/316952",
     "https://www.d1ev.com/newsflash/316950",
     "https://www.d1ev.com/newsflash/316949",
@@ -1999,7 +1960,46 @@
     "https://www.d1ev.com/newsflash/319615",
     "https://www.d1ev.com/newsflash/319616",
     "https://www.d1ev.com/newsflash/319614",
-    "https://www.d1ev.com/newsflash/319613"
+    "https://www.d1ev.com/newsflash/319613",
+    "https://www.d1ev.com/newsflash/319636",
+    "https://www.d1ev.com/newsflash/319618",
+    "https://www.d1ev.com/newsflash/319617",
+    "https://www.d1ev.com/newsflash/319655",
+    "https://www.d1ev.com/newsflash/319653",
+    "https://www.d1ev.com/newsflash/319651",
+    "https://www.d1ev.com/newsflash/319649",
+    "https://www.d1ev.com/newsflash/319646",
+    "https://www.d1ev.com/newsflash/319643",
+    "https://www.d1ev.com/newsflash/319642",
+    "https://www.d1ev.com/newsflash/319641",
+    "https://www.d1ev.com/newsflash/319640",
+    "https://www.d1ev.com/newsflash/319639",
+    "https://www.d1ev.com/newsflash/319638",
+    "https://www.d1ev.com/newsflash/319634",
+    "https://www.d1ev.com/newsflash/319633",
+    "https://www.d1ev.com/newsflash/319631",
+    "https://www.d1ev.com/newsflash/319630",
+    "https://www.d1ev.com/newsflash/319629",
+    "https://www.d1ev.com/newsflash/319627",
+    "https://www.d1ev.com/newsflash/319626",
+    "https://www.d1ev.com/newsflash/319625",
+    "https://www.d1ev.com/newsflash/319622",
+    "https://www.d1ev.com/newsflash/319620",
+    "https://www.d1ev.com/newsflash/319619",
+    "https://www.d1ev.com/newsflash/319645",
+    "https://www.d1ev.com/newsflash/319644",
+    "https://www.d1ev.com/newsflash/319654",
+    "https://www.d1ev.com/newsflash/319652",
+    "https://www.d1ev.com/newsflash/319650",
+    "https://www.d1ev.com/newsflash/319648",
+    "https://www.d1ev.com/newsflash/319647",
+    "https://www.d1ev.com/newsflash/319637",
+    "https://www.d1ev.com/newsflash/319635",
+    "https://www.d1ev.com/newsflash/319632",
+    "https://www.d1ev.com/newsflash/319628",
+    "https://www.d1ev.com/newsflash/319624",
+    "https://www.d1ev.com/newsflash/319623",
+    "https://www.d1ev.com/newsflash/319621"
   ],
   "newsHistory": [
     {
@@ -4971,6 +4971,240 @@
       "title": "谷歌联手英伟达苹果英特尔，Gemma4端侧推理全面提速",
       "source": "第一电动",
       "pushedAt": 1797556156538
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319636",
+      "title": "小米SU7 Ultra续航曝光：最高630公里，1548马力三电机",
+      "source": "第一电动",
+      "pushedAt": 1797579972271
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319618",
+      "title": "车长超5米还能5.6米转弯！全新蔚来ET5T升级中大型旅行车，明日亮相",
+      "source": "第一电动",
+      "pushedAt": 1797579972271
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319617",
+      "title": "蔚来全新ET5T座舱曝光：前排座椅放倒变大床，冷暖箱温域达-10℃至55℃",
+      "source": "第一电动",
+      "pushedAt": 1797579972271
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319655",
+      "title": "零下35℃极寒穿越！小米SU7Pro与YU7长续航版不充电跑完350公里",
+      "source": "第一电动",
+      "pushedAt": 1797579972271
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319653",
+      "title": "摩根士丹利：AI举债潮2027年见顶，2028年后增速难维持",
+      "source": "第一电动",
+      "pushedAt": 1797579972271
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319651",
+      "title": "小鹏图灵芯片拟拆分融资，已向大众、机器人外供",
+      "source": "第一电动",
+      "pushedAt": 1797579972271
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319649",
+      "title": "微软内部讨论为AI时代软件工程师改名",
+      "source": "第一电动",
+      "pushedAt": 1797579972271
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319646",
+      "title": "OpenAI为Dots带来多项更新：ChatGPT应用登陆Apple Watch，深度融入苹果生态",
+      "source": "第一电动",
+      "pushedAt": 1797579972271
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319643",
+      "title": "iPhone也能跑AI智能体了！开源Poki让Siri下岗",
+      "source": "第一电动",
+      "pushedAt": 1797579972271
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319642",
+      "title": "本·阿弗莱克：AI没有感知能力，硅基生命说法自相矛盾",
+      "source": "第一电动",
+      "pushedAt": 1797579972271
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319641",
+      "title": "AIVA首款车型ME7将搭豆包座舱助手双擎版 12月21日展示超级具身智能",
+      "source": "第一电动",
+      "pushedAt": 1797579972271
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319640",
+      "title": "地平线发布征程7P智驾芯片，2027年推向市场，号称迈向L4级自动驾驶超级计算平台",
+      "source": "第一电动",
+      "pushedAt": 1797579972271
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319639",
+      "title": "苹果折叠iPhone Duo成功移植OpenAI电脑操作工具Skydive",
+      "source": "第一电动",
+      "pushedAt": 1797579972271
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319638",
+      "title": "男子听信Grok赌博建议输光积蓄后自杀，xAI遭起诉",
+      "source": "第一电动",
+      "pushedAt": 1797579972271
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319634",
+      "title": "谷歌AI红绿灯计划落地百城，路口停车次数最多减少30%",
+      "source": "第一电动",
+      "pushedAt": 1797579972271
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319633",
+      "title": "Paradox强推生成式AI：员工必须用，拒绝有后果",
+      "source": "第一电动",
+      "pushedAt": 1797579972271
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319631",
+      "title": "地平线发布征程7P智驾芯片 2027年推向市场面向L4自动驾驶",
+      "source": "第一电动",
+      "pushedAt": 1797579972271
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319630",
+      "title": "地平线余凯炮轰智驾芯片算力注水 呼吁统一采用8bit稠密算力",
+      "source": "第一电动",
+      "pushedAt": 1797579972271
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319629",
+      "title": "地平线发布国内首个物理AI原生智能计算架构BPU黎曼，首搭征程7P",
+      "source": "第一电动",
+      "pushedAt": 1797579972271
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319627",
+      "title": "甲骨文1650亿AI数据中心天然气管道获批，木星计划扫清关键障碍",
+      "source": "第一电动",
+      "pushedAt": 1797579972271
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319626",
+      "title": "AI用得越顺手越焦虑：七成重度使用者担心功劳被算到AI头上",
+      "source": "第一电动",
+      "pushedAt": 1797579972271
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319625",
+      "title": "地平线余凯呼吁智驾算力宣传回归真实 承诺统一用8bit稠密算力口径",
+      "source": "第一电动",
+      "pushedAt": 1797579972271
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319622",
+      "title": "2027年研考12月19日开考 教育部严防利用AI大模型作弊",
+      "source": "第一电动",
+      "pushedAt": 1797579972271
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319620",
+      "title": "宝马iX5曝921公里续航，电池重达725.9公斤",
+      "source": "第一电动",
+      "pushedAt": 1797579972271
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319619",
+      "title": "英伟达新商业模式：芯片所有权留自己，与云厂商按租金分成",
+      "source": "第一电动",
+      "pushedAt": 1797579972271
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319645",
+      "title": "奥迪硬派SUV官宣：美国造，用Scout平台，2030年投产",
+      "source": "第一电动",
+      "pushedAt": 1797579972271
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319644",
+      "title": "奥迪借Scout非承载平台造硬派越野，2030年前后美国投产",
+      "source": "第一电动",
+      "pushedAt": 1797579972271
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319654",
+      "title": "蔚来全新ET5T明日发布：中大型旅行轿车，2027年3月到店",
+      "source": "第一电动",
+      "pushedAt": 1797579972271
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319652",
+      "title": "理想超充升级12纵13横 高速站点近1400座覆盖超10万公里",
+      "source": "第一电动",
+      "pushedAt": 1797579972271
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319650",
+      "title": "摩根大通紧急提速后量子加密，明年7月前必须就位",
+      "source": "第一电动",
+      "pushedAt": 1797579972271
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319648",
+      "title": "马斯克：1.7万亿参数Grok4.8下周发布，1.8万亿循环版Grok4.9紧随其后",
+      "source": "第一电动",
+      "pushedAt": 1797579972271
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319647",
+      "title": "特斯拉Cybercab无人出租车误入海滨步行道，被骑行者拦停",
+      "source": "第一电动",
+      "pushedAt": 1797579972271
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319637",
+      "title": "蔚来ET5T换代升级中大型旅行车 新增后驱版配216L前备厢",
+      "source": "第一电动",
+      "pushedAt": 1797579972271
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319635",
+      "title": "Mistral5系列开源模型发布，Flash仅587美元跑分逼近DeepSeek",
+      "source": "第一电动",
+      "pushedAt": 1797579972271
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319632",
+      "title": "高通汽车业务年营收涨超50% 设计赢单管线达650亿美元",
+      "source": "第一电动",
+      "pushedAt": 1797579972271
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319628",
+      "title": "Claude两个月生成数万条生物学发现，Anthropic设1亿美元基金请科学家验证",
+      "source": "第一电动",
+      "pushedAt": 1797579972271
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319624",
+      "title": "吉利雷诺混动新总成发布：纯电平台直接兼容油混插混增程",
+      "source": "第一电动",
+      "pushedAt": 1797579972271
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319623",
+      "title": "蔚来全新ET5T升级中大型旅行车 车长5米06轴距3米05",
+      "source": "第一电动",
+      "pushedAt": 1797579972271
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319621",
+      "title": "Meta推出语音对语音模型MuseRealtimeVoice 每小时成本约9.5元",
+      "source": "第一电动",
+      "pushedAt": 1797579972271
     }
   ],
   "lastUpdated": "2026-12-18"
