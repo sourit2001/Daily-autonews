@@ -1,11 +1,5 @@
 {
   "pushedUrls": [
-    "https://www.d1ev.com/newsflash/317023",
-    "https://www.d1ev.com/newsflash/317021",
-    "https://www.d1ev.com/newsflash/317020",
-    "https://www.d1ev.com/newsflash/317019",
-    "https://www.d1ev.com/newsflash/317018",
-    "https://www.d1ev.com/newsflash/317016",
     "https://www.d1ev.com/newsflash/317015",
     "https://www.d1ev.com/newsflash/317011",
     "https://www.d1ev.com/newsflash/317009",
@@ -1999,7 +1993,13 @@
     "https://www.d1ev.com/newsflash/319700",
     "https://www.d1ev.com/newsflash/319698",
     "https://www.d1ev.com/newsflash/319704",
-    "https://www.d1ev.com/newsflash/319699"
+    "https://www.d1ev.com/newsflash/319699",
+    "https://www.d1ev.com/newsflash/319708",
+    "https://www.d1ev.com/newsflash/319707",
+    "https://www.d1ev.com/newsflash/319709",
+    "https://www.d1ev.com/newsflash/319706",
+    "https://www.d1ev.com/newsflash/319705",
+    "https://www.d1ev.com/newsflash/319710"
   ],
   "newsHistory": [
     {
@@ -5187,6 +5187,42 @@
       "title": "B站开源多语言语音模型IndexTTS2.5 基于华为昇腾NPU训练 吞吐提升64.61%",
       "source": "第一电动",
       "pushedAt": 1797624979701
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319708",
+      "title": "17.68万起！华境S五座版上市，后排双贵妃榻+2米纯平大空间",
+      "source": "第一电动",
+      "pushedAt": 1797641962477
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319707",
+      "title": "Anthropic市值首破2万亿美元，成全球第七大上市公司",
+      "source": "第一电动",
+      "pushedAt": 1797641962477
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319709",
+      "title": "OpenAI调查：研究人员对AI关键决策正确识别率仅51%",
+      "source": "第一电动",
+      "pushedAt": 1797641962477
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319706",
+      "title": "OpenAI自曝AI智能体替研究员做关键决策，20%对话含擅自决定",
+      "source": "第一电动",
+      "pushedAt": 1797641962477
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319705",
+      "title": "OpenAI发布GPT-Live-1.2语音模型：能听能说能看，原生支持实时视频",
+      "source": "第一电动",
+      "pushedAt": 1797641962477
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319710",
+      "title": "2027世界年度车初选名单公布 中国品牌车型占比近半",
+      "source": "第一电动",
+      "pushedAt": 1797641962477
     }
   ],
   "lastUpdated": "2026-12-19"
