@@ -1,12 +1,5 @@
 {
   "pushedUrls": [
-    "https://www.d1ev.com/newsflash/317088",
-    "https://www.d1ev.com/newsflash/317085",
-    "https://www.d1ev.com/newsflash/317080",
-    "https://www.d1ev.com/newsflash/317079",
-    "https://www.d1ev.com/newsflash/317078",
-    "https://www.d1ev.com/newsflash/317076",
-    "https://www.d1ev.com/newsflash/317073",
     "https://www.d1ev.com/newsflash/317069",
     "https://www.d1ev.com/newsflash/317061",
     "https://www.d1ev.com/newsflash/317087",
@@ -1999,7 +1992,14 @@
     "https://www.d1ev.com/newsflash/319744",
     "https://www.d1ev.com/newsflash/319757",
     "https://www.d1ev.com/newsflash/319756",
-    "https://www.d1ev.com/newsflash/319745"
+    "https://www.d1ev.com/newsflash/319745",
+    "https://www.d1ev.com/newsflash/319766",
+    "https://www.d1ev.com/newsflash/319764",
+    "https://www.d1ev.com/newsflash/319762",
+    "https://www.d1ev.com/newsflash/319765",
+    "https://www.d1ev.com/newsflash/319768",
+    "https://www.d1ev.com/newsflash/319767",
+    "https://www.d1ev.com/newsflash/319763"
   ],
   "newsHistory": [
     {
@@ -5229,7 +5229,49 @@
       "title": "东风奕境注册资本增至55亿，首款车交付破万",
       "source": "第一电动",
       "pushedAt": 1797688130474
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319766",
+      "title": "马斯克：二手特斯拉价格快速上涨，部分车型或超新车原价",
+      "source": "第一电动",
+      "pushedAt": 1797703216781
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319764",
+      "title": "蔚来全新ET5T上市17.08万起 车长超5米标配102度电池",
+      "source": "第一电动",
+      "pushedAt": 1797703216781
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319762",
+      "title": "蔚来全新ET5T上市27.88万起 王自如火速下单称卖爆",
+      "source": "第一电动",
+      "pushedAt": 1797703216781
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319765",
+      "title": "Anthropic开源Rattle编程语言 专为大模型写代码设计 可验证至字节层面",
+      "source": "第一电动",
+      "pushedAt": 1797703216781
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319768",
+      "title": "胖东来1.3亿采购310辆坦克700开始到货，员工福利再升级",
+      "source": "第一电动",
+      "pushedAt": 1797703216781
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319767",
+      "title": "蔚来明年要新增1000座换电站 换电县县通安排上了",
+      "source": "第一电动",
+      "pushedAt": 1797703216781
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319763",
+      "title": "尊界V800踏板断裂调查公布 江淮召回2.5万辆并致歉",
+      "source": "第一电动",
+      "pushedAt": 1797703216781
     }
   ],
-  "lastUpdated": "2026-12-19"
+  "lastUpdated": "2026-12-20"
 }
