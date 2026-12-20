@@ -1,7 +1,5 @@
 {
   "pushedUrls": [
-    "https://www.d1ev.com/news/shichang/317153",
-    "https://www.d1ev.com/news/qiye/317152",
     "https://www.d1ev.com/newsflash/317150",
     "https://www.d1ev.com/newsflash/317149",
     "https://www.d1ev.com/news/shichang/317148",
@@ -1999,231 +1997,11 @@
     "https://www.d1ev.com/newsflash/319816",
     "https://www.d1ev.com/newsflash/319814",
     "https://www.d1ev.com/newsflash/319810",
-    "https://www.d1ev.com/newsflash/319809"
+    "https://www.d1ev.com/newsflash/319809",
+    "https://www.d1ev.com/newsflash/319823",
+    "https://www.d1ev.com/newsflash/319824"
   ],
   "newsHistory": [
-    {
-      "url": "https://www.d1ev.com/newsflash/319194",
-      "title": "89.9万起限量99席 极氪009光辉敦煌限定版12月17日上市",
-      "source": "第一电动",
-      "pushedAt": 1797175923509
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319191",
-      "title": "长城新款坦克800谍照曝光 内饰换新或搭4.0T V8",
-      "source": "第一电动",
-      "pushedAt": 1797175923509
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319188",
-      "title": "小米5C充电桩实装曝光 800A大电流替换特来电设备",
-      "source": "第一电动",
-      "pushedAt": 1797175923509
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319185",
-      "title": "蔚来ES8改款谍照曝光 或换新门把手前脸微调",
-      "source": "第一电动",
-      "pushedAt": 1797175923509
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319182",
-      "title": "魏牌双V纯电版上市提前至下周，搭全球首款混合固液电池",
-      "source": "第一电动",
-      "pushedAt": 1797175923509
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319172",
-      "title": "玛莎拉蒂新Levante内饰曝光，鸿蒙座舱上车",
-      "source": "第一电动",
-      "pushedAt": 1797175923509
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319197",
-      "title": "电车变充电宝 车主谷时充电峰时放电月入数百元",
-      "source": "第一电动",
-      "pushedAt": 1797175923509
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319193",
-      "title": "大众拟将中国研发电动车引入北美 含增程车型",
-      "source": "第一电动",
-      "pushedAt": 1797175923509
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319192",
-      "title": "广汽丰田铂智智驾总里程破1.5亿公里 泊车辅助超1122万次",
-      "source": "第一电动",
-      "pushedAt": 1797175923509
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319187",
-      "title": "金山办公CEO章庆元：AI写PPT对企业价值不大 企业真正关心的是降本增收",
-      "source": "第一电动",
-      "pushedAt": 1797175923509
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319186",
-      "title": "越便宜的车越该买新能源？博主：家充每公里不到1毛",
-      "source": "第一电动",
-      "pushedAt": 1797175923509
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319178",
-      "title": "小米5C充电桩实装被指换壳特来电 铭牌仍是特来电",
-      "source": "第一电动",
-      "pushedAt": 1797175923509
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319167",
-      "title": "全球仅6%成年人每日工作用AI，普及率远低预期",
-      "source": "第一电动",
-      "pushedAt": 1797175923509
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319166",
-      "title": "昇腾携手MiniMax等大模型厂商共建开源生态",
-      "source": "第一电动",
-      "pushedAt": 1797175923509
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319164",
-      "title": "大众考虑引入中国研发电动车赴美生产，重振美国业务",
-      "source": "第一电动",
-      "pushedAt": 1797175923509
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319163",
-      "title": "冯骥谈GPT-6.3Astra：真正大冲击还远没开始 别脑热买AI课",
-      "source": "第一电动",
-      "pushedAt": 1797175923509
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319161",
-      "title": "AI抢了应届生饭碗，美国经济每年恐损失110亿美元",
-      "source": "第一电动",
-      "pushedAt": 1797175923509
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319196",
-      "title": "微软高管称React已死 断言智能体将改写所有软件",
-      "source": "第一电动",
-      "pushedAt": 1797175923509
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319195",
-      "title": "领克首款量产性能SUV预告图发布 轿跑造型配激光雷达",
-      "source": "第一电动",
-      "pushedAt": 1797175923509
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319190",
-      "title": "坦克800内饰大改！换装怀挡配悬浮大屏，还有V8动力",
-      "source": "第一电动",
-      "pushedAt": 1797175923509
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319189",
-      "title": "奥迪A6L裸车价跌至26万 豪华车集体降价求生",
-      "source": "第一电动",
-      "pushedAt": 1797175923509
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319184",
-      "title": "腾讯WorkBuddy教师积分翻倍至2000分 已领用户可再领1000分",
-      "source": "第一电动",
-      "pushedAt": 1797175923509
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319183",
-      "title": "MiniMax MPlan订阅套餐正式支持DeepSeekFlash模型 成本直降72%",
-      "source": "第一电动",
-      "pushedAt": 1797175923509
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319181",
-      "title": "猫咪拦路Cybercab被迫停车 马斯克称改进措施准备中",
-      "source": "第一电动",
-      "pushedAt": 1797175923509
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319180",
-      "title": "昇腾与DeepSeek全链路合作落地，MiniMax智谱KIMI等头部厂商跟进适配",
-      "source": "第一电动",
-      "pushedAt": 1797175923509
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319179",
-      "title": "三星拟3000亿韩元入股Rebellions 估值或达5万亿韩元",
-      "source": "第一电动",
-      "pushedAt": 1797175923509
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319177",
-      "title": "马斯克：手动驾驶燃油车就像骑马用翻盖手机",
-      "source": "第一电动",
-      "pushedAt": 1797175923509
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319176",
-      "title": "傅盛用GPT-6.3五分钟做出网页版王者荣耀",
-      "source": "第一电动",
-      "pushedAt": 1797175923509
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319175",
-      "title": "特斯拉Cybercab被猫咪拦路趴窝 马斯克回应改进即将到来",
-      "source": "第一电动",
-      "pushedAt": 1797175923509
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319174",
-      "title": "特斯拉Cybercab被猫拦路 马斯克回应改进即将到来",
-      "source": "第一电动",
-      "pushedAt": 1797175923509
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319173",
-      "title": "仰望U9确认加入极限竞速地平线6 2027年1月上线",
-      "source": "第一电动",
-      "pushedAt": 1797175923509
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319171",
-      "title": "腾势汽车提醒车主警惕冒名召回诈骗，切勿点击陌生链接",
-      "source": "第一电动",
-      "pushedAt": 1797175923509
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319170",
-      "title": "小米SU7/YU7推送OTA 1.20 苹果iPhone数字钥匙上线",
-      "source": "第一电动",
-      "pushedAt": 1797175923509
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319169",
-      "title": "俄罗斯车主破解特斯拉FSD V15 在未验证道路上成功开跑",
-      "source": "第一电动",
-      "pushedAt": 1797175923509
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319168",
-      "title": "昇腾开源代码超3500万行，外部开发者贡献过半",
-      "source": "第一电动",
-      "pushedAt": 1797175923509
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319165",
-      "title": "首款搭载英特尔智能语音助手磁轴键盘RK R87HE发布",
-      "source": "第一电动",
-      "pushedAt": 1797175923509
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319162",
-      "title": "方程豹钛9开启批量交付 延期超30天每天补一天免费闪充",
-      "source": "第一电动",
-      "pushedAt": 1797175923509
-    },
     {
       "url": "https://www.d1ev.com/newsflash/319227",
       "title": "蔚来全新ET5T官图发布 车长近5米12月19日首秀",
@@ -5391,7 +5169,19 @@
       "title": "李斌谈换电竞争：大家都做换电了，我们不需要再解释",
       "source": "第一电动",
       "pushedAt": 1797775225205
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319823",
+      "title": "小米SU7 Ultra申报信息曝光：1138kW三电机+93.7kWh电池，最高续航630km",
+      "source": "第一电动",
+      "pushedAt": 1797790374591
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319824",
+      "title": "黄仁勋马斯克齐声反对AI研究限制，开源才是AI革命必要条件",
+      "source": "第一电动",
+      "pushedAt": 1797790374591
     }
   ],
-  "lastUpdated": "2026-12-20"
+  "lastUpdated": "2026-12-21"
 }
