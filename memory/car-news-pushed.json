@@ -1,9 +1,5 @@
 {
   "pushedUrls": [
-    "https://www.d1ev.com/newsflash/317069",
-    "https://www.d1ev.com/newsflash/317061",
-    "https://www.d1ev.com/newsflash/317087",
-    "https://www.d1ev.com/newsflash/317084",
     "https://www.d1ev.com/newsflash/317083",
     "https://www.d1ev.com/news/shichang/317081",
     "https://www.d1ev.com/newsflash/317077",
@@ -1999,7 +1995,11 @@
     "https://www.d1ev.com/newsflash/319765",
     "https://www.d1ev.com/newsflash/319768",
     "https://www.d1ev.com/newsflash/319767",
-    "https://www.d1ev.com/newsflash/319763"
+    "https://www.d1ev.com/newsflash/319763",
+    "https://www.d1ev.com/newsflash/319772",
+    "https://www.d1ev.com/newsflash/319771",
+    "https://www.d1ev.com/newsflash/319769",
+    "https://www.d1ev.com/newsflash/319770"
   ],
   "newsHistory": [
     {
@@ -5271,6 +5271,30 @@
       "title": "尊界V800踏板断裂调查公布 江淮召回2.5万辆并致歉",
       "source": "第一电动",
       "pushedAt": 1797703216781
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319772",
+      "title": "OpenAI最强大模型被曝能还原碎纸文件、猜手机解锁密码",
+      "source": "第一电动",
+      "pushedAt": 1797726063113
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319771",
+      "title": "DeepMind核心成员辞职呼吁放缓AI研发：恐酿成AI版切尔诺贝利事故",
+      "source": "第一电动",
+      "pushedAt": 1797726063113
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319769",
+      "title": "新闻周刊起诉OpenAI：未经授权用数万篇文章训练ChatGPT，每篇索赔最高15万美元",
+      "source": "第一电动",
+      "pushedAt": 1797726063113
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319770",
+      "title": "Anthropic限制Claude训练研究能力 投资人批过河拆桥",
+      "source": "第一电动",
+      "pushedAt": 1797726063113
     }
   ],
   "lastUpdated": "2026-12-20"
