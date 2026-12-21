@@ -1,29 +1,5 @@
 {
   "pushedUrls": [
-    "https://www.d1ev.com/newsflash/317282",
-    "https://www.d1ev.com/newsflash/317283",
-    "https://www.d1ev.com/newsflash/317280",
-    "https://www.d1ev.com/newsflash/317289",
-    "https://www.d1ev.com/newsflash/317288",
-    "https://www.d1ev.com/newsflash/317286",
-    "https://www.d1ev.com/newsflash/317281",
-    "https://www.d1ev.com/newsflash/317279",
-    "https://www.d1ev.com/newsflash/317277",
-    "https://www.d1ev.com/newsflash/317276",
-    "https://www.d1ev.com/newsflash/317275",
-    "https://www.d1ev.com/newsflash/317357",
-    "https://www.d1ev.com/newsflash/317355",
-    "https://www.d1ev.com/newsflash/317354",
-    "https://www.d1ev.com/newsflash/317347",
-    "https://www.d1ev.com/newsflash/317343",
-    "https://www.d1ev.com/newsflash/317342",
-    "https://www.d1ev.com/newsflash/317339",
-    "https://www.d1ev.com/newsflash/317336",
-    "https://www.d1ev.com/newsflash/317329",
-    "https://www.d1ev.com/newsflash/317327",
-    "https://www.d1ev.com/newsflash/317323",
-    "https://www.d1ev.com/newsflash/317317",
-    "https://www.d1ev.com/newsflash/317353",
     "https://www.d1ev.com/newsflash/317348",
     "https://www.d1ev.com/newsflash/317341",
     "https://www.d1ev.com/newsflash/317338",
@@ -1999,7 +1975,31 @@
     "https://www.d1ev.com/newsflash/319853",
     "https://www.d1ev.com/newsflash/319850",
     "https://www.d1ev.com/newsflash/319847",
-    "https://www.d1ev.com/newsflash/319843"
+    "https://www.d1ev.com/newsflash/319843",
+    "https://www.d1ev.com/newsflash/319911",
+    "https://www.d1ev.com/newsflash/319904",
+    "https://www.d1ev.com/newsflash/319903",
+    "https://www.d1ev.com/newsflash/319907",
+    "https://www.d1ev.com/newsflash/319906",
+    "https://www.d1ev.com/newsflash/319905",
+    "https://www.d1ev.com/newsflash/319902",
+    "https://www.d1ev.com/newsflash/319901",
+    "https://www.d1ev.com/newsflash/319900",
+    "https://www.d1ev.com/newsflash/319899",
+    "https://www.d1ev.com/newsflash/319898",
+    "https://www.d1ev.com/newsflash/319888",
+    "https://www.d1ev.com/newsflash/319887",
+    "https://www.d1ev.com/newsflash/319897",
+    "https://www.d1ev.com/newsflash/319896",
+    "https://www.d1ev.com/newsflash/319895",
+    "https://www.d1ev.com/newsflash/319891",
+    "https://www.d1ev.com/newsflash/319910",
+    "https://www.d1ev.com/newsflash/319909",
+    "https://www.d1ev.com/newsflash/319908",
+    "https://www.d1ev.com/newsflash/319893",
+    "https://www.d1ev.com/newsflash/319892",
+    "https://www.d1ev.com/newsflash/319890",
+    "https://www.d1ev.com/newsflash/319889"
   ],
   "newsHistory": [
     {
@@ -5349,7 +5349,151 @@
       "title": "Bun 1.5发布：Claude Code内存CPU占用直降40%，启动快20%",
       "source": "第一电动",
       "pushedAt": 1797852682763
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319911",
+      "title": "MG07旅行版伪装车曝光，明年欧洲上市暂无国内计划",
+      "source": "第一电动",
+      "pushedAt": 1797885971436
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319904",
+      "title": "OpenAI首个芯片设计模型GPT-Ada曝光：90%设计达标，吞吐量达参考核5倍",
+      "source": "第一电动",
+      "pushedAt": 1797885971436
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319903",
+      "title": "赛豆首款车型AIVAME7亮相，韩路称其最智能车，预售价25万-35万元",
+      "source": "第一电动",
+      "pushedAt": 1797885971436
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319907",
+      "title": "科技巨头抢招能源专家 应对AI电力荒",
+      "source": "第一电动",
+      "pushedAt": 1797885971436
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319906",
+      "title": "苹果请求驳回OpenAI反诉 指责奥尔特曼指控缺乏证据",
+      "source": "第一电动",
+      "pushedAt": 1797885971436
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319905",
+      "title": "亚马逊开放购物服务，Instinct成首个获授权第三方AI助手",
+      "source": "第一电动",
+      "pushedAt": 1797885971436
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319902",
+      "title": "OpenAI推出Voyager计划，首个模型GPT-Ada开放芯片设计等前沿能力",
+      "source": "第一电动",
+      "pushedAt": 1797885971436
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319901",
+      "title": "OpenAI与Anthropic被曝付费开放未发布前沿AI模型 部分交易达数亿美元",
+      "source": "第一电动",
+      "pushedAt": 1797885971436
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319900",
+      "title": "广汽埃安AION i60纯电SUV登陆香港 意向价25.99万港元",
+      "source": "第一电动",
+      "pushedAt": 1797885971436
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319899",
+      "title": "AIVA首款车定名ME7，李博回应纯血豆包汽车称呼：是鼓励也是鞭策",
+      "source": "第一电动",
+      "pushedAt": 1797885971436
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319898",
+      "title": "日本自研最强AI模型开源：312亿参数，每Token仅激活32亿",
+      "source": "第一电动",
+      "pushedAt": 1797885971436
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319888",
+      "title": "小米汽车科普冬季续航：双模热泵加持，零下15度SU7 Pro跑565公里",
+      "source": "第一电动",
+      "pushedAt": 1797885971436
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319887",
+      "title": "零下17℃实测368公里！零跑D19冬季纯电续航达成率74%",
+      "source": "第一电动",
+      "pushedAt": 1797885971436
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319897",
+      "title": "中国车在欧洲杀疯了！11月注册量翻倍破16万辆，份额近14%",
+      "source": "第一电动",
+      "pushedAt": 1797885971436
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319896",
+      "title": "中国车欧洲卖爆了！11月注册量翻倍破16万辆，份额近14%",
+      "source": "第一电动",
+      "pushedAt": 1797885971436
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319895",
+      "title": "欧盟欧洲制造谈判几分钟就崩了 2035燃油车禁令放宽也黄了",
+      "source": "第一电动",
+      "pushedAt": 1797885971436
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319891",
+      "title": "欧盟欧洲制造立法谈崩，2035燃油车禁令放宽也未达成一致",
+      "source": "第一电动",
+      "pushedAt": 1797885971436
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319910",
+      "title": "特斯拉Cybercab首任车主买车只能自用，接送客户或算商业活动",
+      "source": "第一电动",
+      "pushedAt": 1797885971436
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319909",
+      "title": "李斌放话：全新ET5T预订量创蔚来历史同期新高，目标三年内旅行车成30万级主流",
+      "source": "第一电动",
+      "pushedAt": 1797885971436
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319908",
+      "title": "大众汽车面临2027年大规模罢工威胁 工会一致投票支持警告性罢工",
+      "source": "第一电动",
+      "pushedAt": 1797885971436
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319893",
+      "title": "英特尔亮出32核512GB显存GPU，单一客户豪掷22亿美元",
+      "source": "第一电动",
+      "pushedAt": 1797885971436
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319892",
+      "title": "DeepSeek网页App端将推付费功能：按量计费，免费额度用完可自选开启",
+      "source": "第一电动",
+      "pushedAt": 1797885971436
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319890",
+      "title": "宝马5系裸车价杀到22.98万？官方回应：指导价没变，是叠加补贴后的价格",
+      "source": "第一电动",
+      "pushedAt": 1797885971436
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319889",
+      "title": "谷歌Antigravity远程智能体全量上线，手机版即将推出",
+      "source": "第一电动",
+      "pushedAt": 1797885971436
     }
   ],
-  "lastUpdated": "2026-12-21"
+  "lastUpdated": "2026-12-22"
 }
