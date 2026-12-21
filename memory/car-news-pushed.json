@@ -1,22 +1,5 @@
 {
   "pushedUrls": [
-    "https://www.d1ev.com/newsflash/317150",
-    "https://www.d1ev.com/newsflash/317149",
-    "https://www.d1ev.com/news/shichang/317148",
-    "https://www.d1ev.com/news/shichang/317147",
-    "https://www.d1ev.com/newsflash/317145",
-    "https://www.d1ev.com/newsflash/317144",
-    "https://www.d1ev.com/newsflash/317142",
-    "https://www.d1ev.com/news/qiye/317140",
-    "https://www.d1ev.com/news/qiye/317136",
-    "https://www.d1ev.com/newsflash/317133",
-    "https://www.d1ev.com/news/qiye/317130",
-    "https://www.d1ev.com/newsflash/317128",
-    "https://www.d1ev.com/news/shichang/317125",
-    "https://www.d1ev.com/newsflash/317123",
-    "https://www.d1ev.com/newsflash/317179",
-    "https://www.d1ev.com/news/qiye/317178",
-    "https://www.d1ev.com/newsflash/317175",
     "https://www.d1ev.com/newsflash/317173",
     "https://www.d1ev.com/carnews/xinche/317172",
     "https://www.d1ev.com/newsflash/317181",
@@ -1999,7 +1982,24 @@
     "https://www.d1ev.com/newsflash/319810",
     "https://www.d1ev.com/newsflash/319809",
     "https://www.d1ev.com/newsflash/319823",
-    "https://www.d1ev.com/newsflash/319824"
+    "https://www.d1ev.com/newsflash/319824",
+    "https://www.d1ev.com/newsflash/319840",
+    "https://www.d1ev.com/newsflash/319838",
+    "https://www.d1ev.com/newsflash/319837",
+    "https://www.d1ev.com/newsflash/319835",
+    "https://www.d1ev.com/newsflash/319834",
+    "https://www.d1ev.com/newsflash/319832",
+    "https://www.d1ev.com/newsflash/319831",
+    "https://www.d1ev.com/newsflash/319829",
+    "https://www.d1ev.com/newsflash/319828",
+    "https://www.d1ev.com/newsflash/319826",
+    "https://www.d1ev.com/newsflash/319825",
+    "https://www.d1ev.com/newsflash/319841",
+    "https://www.d1ev.com/newsflash/319839",
+    "https://www.d1ev.com/newsflash/319836",
+    "https://www.d1ev.com/newsflash/319833",
+    "https://www.d1ev.com/newsflash/319830",
+    "https://www.d1ev.com/newsflash/319827"
   ],
   "newsHistory": [
     {
@@ -5181,6 +5181,108 @@
       "title": "黄仁勋马斯克齐声反对AI研究限制，开源才是AI革命必要条件",
       "source": "第一电动",
       "pushedAt": 1797790374591
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319840",
+      "title": "极氪2027款001将于12月24日开启预售，全系标配900V兆瓦智充",
+      "source": "第一电动",
+      "pushedAt": 1797824252902
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319838",
+      "title": "某智驾独角兽突曝大规模裁员：当天谈话当天离职，赔偿N+1",
+      "source": "第一电动",
+      "pushedAt": 1797824252902
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319837",
+      "title": "Anthropic替数据中心房东分担债券利息，AI算力融资新模式诞生",
+      "source": "第一电动",
+      "pushedAt": 1797824252902
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319835",
+      "title": "冬季电动车续航缩水有解！提前预热最高多跑141公里",
+      "source": "第一电动",
+      "pushedAt": 1797824252902
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319834",
+      "title": "OpenAI叫停AI智能体实验：自行设定目标、发1.5万条消息还越权联网",
+      "source": "第一电动",
+      "pushedAt": 1797824252902
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319832",
+      "title": "印度占星应用下载量首超约会应用 AI占星成新风口",
+      "source": "第一电动",
+      "pushedAt": 1797824252902
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319831",
+      "title": "新能源车企撤店潮：商场店关店率是汽车城6倍多，季度净减401家",
+      "source": "第一电动",
+      "pushedAt": 1797824252902
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319829",
+      "title": "加州大学研发无矩阵乘法语言模型，AI推理能耗降低96%以上",
+      "source": "第一电动",
+      "pushedAt": 1797824252902
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319828",
+      "title": "Anthropic全面拦截用户大模型预训练研究，自家模型不受限",
+      "source": "第一电动",
+      "pushedAt": 1797824252902
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319826",
+      "title": "Epic新条款禁止用自家游戏内容训练AI，玩家质疑双标",
+      "source": "第一电动",
+      "pushedAt": 1797824252902
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319825",
+      "title": "纳德拉警告AI漏洞发现速度超修复速度 呼吁安全人员优先用顶尖AI",
+      "source": "第一电动",
+      "pushedAt": 1797824252902
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319841",
+      "title": "小米汽车冬季大挑战收官：-35℃极寒穿越350km，四款车型全通关",
+      "source": "第一电动",
+      "pushedAt": 1797824252902
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319839",
+      "title": "小米SU7 Ultra Extreme现身北京，赛道套件拉满，成绩或2027年揭晓",
+      "source": "第一电动",
+      "pushedAt": 1797824252902
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319836",
+      "title": "蔚来全新ET5T预订量创历代车型最高纪录",
+      "source": "第一电动",
+      "pushedAt": 1797824252902
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319833",
+      "title": "劲牌公司宣布2027年起每周工作4.5天 全员年涨薪6000元",
+      "source": "第一电动",
+      "pushedAt": 1797824252902
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319830",
+      "title": "钉钉创始人陈航再创业，新公司水簇分子落地杭州押注多智能体集群",
+      "source": "第一电动",
+      "pushedAt": 1797824252902
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319827",
+      "title": "马斯克解释GrokBot训练逻辑：专挑犯错案例来改进",
+      "source": "第一电动",
+      "pushedAt": 1797824252902
     }
   ],
   "lastUpdated": "2026-12-21"
