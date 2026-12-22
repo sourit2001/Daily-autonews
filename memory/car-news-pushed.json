@@ -1,28 +1,5 @@
 {
   "pushedUrls": [
-    "https://www.d1ev.com/newsflash/317404",
-    "https://www.d1ev.com/newsflash/317402",
-    "https://www.d1ev.com/newsflash/317414",
-    "https://www.d1ev.com/newsflash/317408",
-    "https://www.d1ev.com/newsflash/317406",
-    "https://www.d1ev.com/newsflash/317403",
-    "https://www.d1ev.com/newsflash/317394",
-    "https://www.d1ev.com/newsflash/317393",
-    "https://www.d1ev.com/newsflash/317391",
-    "https://www.d1ev.com/newsflash/317390",
-    "https://www.d1ev.com/newsflash/317388",
-    "https://www.d1ev.com/newsflash/317416",
-    "https://www.d1ev.com/newsflash/317413",
-    "https://www.d1ev.com/newsflash/317411",
-    "https://www.d1ev.com/newsflash/317410",
-    "https://www.d1ev.com/newsflash/317409",
-    "https://www.d1ev.com/newsflash/317405",
-    "https://www.d1ev.com/newsflash/317401",
-    "https://www.d1ev.com/newsflash/317400",
-    "https://www.d1ev.com/newsflash/317399",
-    "https://www.d1ev.com/newsflash/317398",
-    "https://www.d1ev.com/newsflash/317397",
-    "https://www.d1ev.com/newsflash/317396",
     "https://www.d1ev.com/newsflash/317395",
     "https://www.d1ev.com/newsflash/317392",
     "https://www.d1ev.com/newsflash/317389",
@@ -1999,7 +1976,30 @@
     "https://www.d1ev.com/newsflash/319944",
     "https://www.d1ev.com/newsflash/319942",
     "https://www.d1ev.com/newsflash/319940",
-    "https://www.d1ev.com/newsflash/319936"
+    "https://www.d1ev.com/newsflash/319936",
+    "https://www.d1ev.com/newsflash/320003",
+    "https://www.d1ev.com/newsflash/319984",
+    "https://www.d1ev.com/newsflash/320002",
+    "https://www.d1ev.com/newsflash/320001",
+    "https://www.d1ev.com/newsflash/320000",
+    "https://www.d1ev.com/newsflash/319998",
+    "https://www.d1ev.com/newsflash/319997",
+    "https://www.d1ev.com/newsflash/319996",
+    "https://www.d1ev.com/newsflash/319994",
+    "https://www.d1ev.com/newsflash/319992",
+    "https://www.d1ev.com/newsflash/319991",
+    "https://www.d1ev.com/newsflash/319990",
+    "https://www.d1ev.com/newsflash/319989",
+    "https://www.d1ev.com/newsflash/319987",
+    "https://www.d1ev.com/newsflash/319986",
+    "https://www.d1ev.com/newsflash/319982",
+    "https://www.d1ev.com/newsflash/320004",
+    "https://www.d1ev.com/newsflash/319999",
+    "https://www.d1ev.com/newsflash/319995",
+    "https://www.d1ev.com/newsflash/319993",
+    "https://www.d1ev.com/newsflash/319988",
+    "https://www.d1ev.com/newsflash/319985",
+    "https://www.d1ev.com/newsflash/319983"
   ],
   "newsHistory": [
     {
@@ -5607,7 +5607,145 @@
       "title": "固特异SightLine技术落地蔚来ET5T，无额外传感器识别水滑风险",
       "source": "第一电动",
       "pushedAt": 1797937675175
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/320003",
+      "title": "领克20车系交付破6万台，上市一小时大定超1.4万台",
+      "source": "第一电动",
+      "pushedAt": 1797964869770
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319984",
+      "title": "2027款长安CS75PLUS蓝鲸超擎混动12月29日上市，10.89万起",
+      "source": "第一电动",
+      "pushedAt": 1797964869770
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/320002",
+      "title": "谷歌集中取消跨区订阅Google AI Pro并自动退款",
+      "source": "第一电动",
+      "pushedAt": 1797964869770
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/320001",
+      "title": "AI账号倒卖猖獗，两平台损失超4100万美元",
+      "source": "第一电动",
+      "pushedAt": 1797964869770
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/320000",
+      "title": "动力电池安全责任划分成焦点 专家建议谁定义谁兜底",
+      "source": "第一电动",
+      "pushedAt": 1797964869770
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319998",
+      "title": "OpenAI宣布在多伦多设办公室，加拿大成全球API开发者前十市场",
+      "source": "第一电动",
+      "pushedAt": 1797964869770
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319997",
+      "title": "OpenAI发布专业研发新模型GPT-Ada 芯片设计吞吐量达参考设计5倍",
+      "source": "第一电动",
+      "pushedAt": 1797964869770
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319996",
+      "title": "国调基金二期领投电信AI公司第二轮增资 中国电信保留控制权",
+      "source": "第一电动",
+      "pushedAt": 1797964869770
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319994",
+      "title": "七成投资者押注AI资本支出两年内见顶，2028年支出或不及预期",
+      "source": "第一电动",
+      "pushedAt": 1797964869770
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319992",
+      "title": "OpenAI发布GPT-Ada，Anthropic双模型炸场，AI圈卷到让人睡不着",
+      "source": "第一电动",
+      "pushedAt": 1797964869770
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319991",
+      "title": "Anthropic被曝承诺放缓AI研发只是走过场 实际进度未减速",
+      "source": "第一电动",
+      "pushedAt": 1797964869770
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319990",
+      "title": "白宫发布19页备忘录，要求联邦机构加强AI风险监管执法",
+      "source": "第一电动",
+      "pushedAt": 1797964869770
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319989",
+      "title": "零下40℃冻两年 特斯拉Model 3电池仅衰减6%",
+      "source": "第一电动",
+      "pushedAt": 1797964869770
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319987",
+      "title": "一汽-大众CSP高端新能源项目启动 长春基地油电混智协同转型",
+      "source": "第一电动",
+      "pushedAt": 1797964869770
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319986",
+      "title": "蔚来宁德时代深化合作，大圆柱电池2028年全面上车",
+      "source": "第一电动",
+      "pushedAt": 1797964869770
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319982",
+      "title": "豆包工作接入Kimi K3.2Flash，支持百万上下文与国产芯片适配",
+      "source": "第一电动",
+      "pushedAt": 1797964869770
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/320004",
+      "title": "特斯拉Autopilot又出事！医生驾车撞半挂车身亡，妻子追加起诉特斯拉",
+      "source": "第一电动",
+      "pushedAt": 1797964869770
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319999",
+      "title": "特斯拉无人出租车单笔利润超Waymo十倍 Uber三倍",
+      "source": "第一电动",
+      "pushedAt": 1797964869770
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319995",
+      "title": "摩根大通下调CoWoS需求预期，2028年供需缺口有望消除",
+      "source": "第一电动",
+      "pushedAt": 1797964869770
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319993",
+      "title": "问界要出轿车了？赛力斯申请注册E9/E8/E7商标",
+      "source": "第一电动",
+      "pushedAt": 1797964869770
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319988",
+      "title": "Anthropic发布Opus5.6和Sonnet5.6，代码与视觉能力大幅增强",
+      "source": "第一电动",
+      "pushedAt": 1797964869770
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319985",
+      "title": "Gemini也开始分忙闲时！中午12点到晚10点限时提高使用额度",
+      "source": "第一电动",
+      "pushedAt": 1797964869770
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/319983",
+      "title": "Kimi发布K3.2Flash模型 价格较旗舰Pro降近九成",
+      "source": "第一电动",
+      "pushedAt": 1797964869770
     }
   ],
-  "lastUpdated": "2026-12-22"
+  "lastUpdated": "2026-12-23"
 }
