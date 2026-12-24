@@ -1,7 +1,5 @@
 {
   "pushedUrls": [
-    "https://www.d1ev.com/newsflash/317667",
-    "https://www.d1ev.com/newsflash/317665",
     "https://www.d1ev.com/newsflash/317660",
     "https://www.d1ev.com/newsflash/317659",
     "https://www.d1ev.com/newsflash/317794",
@@ -1999,33 +1997,11 @@
     "https://www.d1ev.com/newsflash/320229",
     "https://www.d1ev.com/newsflash/320230",
     "https://www.d1ev.com/newsflash/320225",
-    "https://www.d1ev.com/newsflash/320220"
+    "https://www.d1ev.com/newsflash/320220",
+    "https://www.d1ev.com/newsflash/320233",
+    "https://www.d1ev.com/newsflash/320234"
   ],
   "newsHistory": [
-    {
-      "url": "https://www.d1ev.com/newsflash/319611",
-      "title": "摩根大通给1.1万顾问每人配25个AI智能体",
-      "source": "第一电动",
-      "pushedAt": 1797538420785
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319612",
-      "title": "DeepSeek上线语音助手：四种音色可选，接入苹果灵动岛和小米超级岛",
-      "source": "第一电动",
-      "pushedAt": 1797538420785
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319610",
-      "title": "GPT-6.3Astra能直接解析马赛克，1分51秒还原文字信息",
-      "source": "第一电动",
-      "pushedAt": 1797538420785
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319609",
-      "title": "2030年中国算力用电将达8000亿千瓦时，相当于8个三峡电站年发电量",
-      "source": "第一电动",
-      "pushedAt": 1797538420785
-    },
     {
       "url": "https://www.d1ev.com/newsflash/319615",
       "title": "谷歌为抢儿童用户推AI聊天机器人，被罚10亿美元",
@@ -5625,6 +5601,18 @@
       "title": "奔驰纯电CLA在华年销不足3000辆，供应商产线闲置拟索赔",
       "source": "第一电动",
       "pushedAt": 1798141579502
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/320233",
+      "title": "日产GT-R放弃纯电转投混动，600马力V6或2030年亮相",
+      "source": "第一电动",
+      "pushedAt": 1798156339912
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/320234",
+      "title": "日产R36 GT-R放弃纯电改混动 预计2030年前后发布",
+      "source": "第一电动",
+      "pushedAt": 1798156339912
     }
   ],
   "lastUpdated": "2026-12-25"
