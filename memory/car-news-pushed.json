@@ -1,6 +1,5 @@
 {
   "pushedUrls": [
-    "https://www.d1ev.com/newsflash/317817",
     "https://www.d1ev.com/newsflash/317815",
     "https://www.d1ev.com/newsflash/317814",
     "https://www.d1ev.com/newsflash/317812",
@@ -1999,51 +1998,10 @@
     "https://www.d1ev.com/newsflash/320307",
     "https://www.d1ev.com/newsflash/320306",
     "https://www.d1ev.com/newsflash/320305",
-    "https://www.d1ev.com/newsflash/320304"
+    "https://www.d1ev.com/newsflash/320304",
+    "https://www.d1ev.com/newsflash/320314"
   ],
   "newsHistory": [
-    {
-      "url": "https://www.d1ev.com/newsflash/319703",
-      "title": "魏牌V9X/V8XEV上市 搭全球首款龙鳞甲混合固液电池 26.98万起",
-      "source": "第一电动",
-      "pushedAt": 1797624979701
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319702",
-      "title": "华境S五座版18.68万起上市，全系标配华为乾崑智驾ADS5Pro",
-      "source": "第一电动",
-      "pushedAt": 1797624979701
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319701",
-      "title": "28.98万起！问界新M7上市：全系800V+双腔空悬，综合续航1475公里",
-      "source": "第一电动",
-      "pushedAt": 1797624979701
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319700",
-      "title": "92%欧洲受访者认为应放缓AI发展速度",
-      "source": "第一电动",
-      "pushedAt": 1797624979701
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319698",
-      "title": "全球首款量产搭载星空6P芯片车型来了！风云T9L打造中国首款整车智能体SUV",
-      "source": "第一电动",
-      "pushedAt": 1797624979701
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319704",
-      "title": "谷歌发布Gemini Helium模型：百万上下文，编程速度翻倍，成本降三成",
-      "source": "第一电动",
-      "pushedAt": 1797624979701
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319699",
-      "title": "B站开源多语言语音模型IndexTTS2.5 基于华为昇腾NPU训练 吞吐提升64.61%",
-      "source": "第一电动",
-      "pushedAt": 1797624979701
-    },
     {
       "url": "https://www.d1ev.com/newsflash/319708",
       "title": "17.68万起！华境S五座版上市，后排双贵妃榻+2米纯平大空间",
@@ -5547,6 +5505,12 @@
       "title": "智谱ZCode送出圣诞大礼：GLM-5.4每人可领1亿Token",
       "source": "第一电动",
       "pushedAt": 1798227129261
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/320314",
+      "title": "马斯克：SpaceX用22万块GB300，20天训练3.6T循环模型",
+      "source": "第一电动",
+      "pushedAt": 1798242006090
     }
   ],
   "lastUpdated": "2026-12-26"
