@@ -1,25 +1,5 @@
 {
   "pushedUrls": [
-    "https://www.d1ev.com/newsflash/317851",
-    "https://www.d1ev.com/newsflash/317850",
-    "https://www.d1ev.com/newsflash/317849",
-    "https://www.d1ev.com/newsflash/317840",
-    "https://www.d1ev.com/newsflash/317838",
-    "https://www.d1ev.com/newsflash/317835",
-    "https://www.d1ev.com/newsflash/317831",
-    "https://www.d1ev.com/newsflash/317826",
-    "https://www.d1ev.com/newsflash/317845",
-    "https://www.d1ev.com/newsflash/317827",
-    "https://www.d1ev.com/newsflash/317862",
-    "https://www.d1ev.com/newsflash/317861",
-    "https://www.d1ev.com/newsflash/317860",
-    "https://www.d1ev.com/newsflash/317859",
-    "https://www.d1ev.com/newsflash/317854",
-    "https://www.d1ev.com/newsflash/317853",
-    "https://www.d1ev.com/newsflash/317852",
-    "https://www.d1ev.com/newsflash/317848",
-    "https://www.d1ev.com/newsflash/317843",
-    "https://www.d1ev.com/newsflash/317842",
     "https://www.d1ev.com/newsflash/317841",
     "https://www.d1ev.com/newsflash/317837",
     "https://www.d1ev.com/newsflash/317833",
@@ -1999,201 +1979,29 @@
     "https://www.d1ev.com/newsflash/320323",
     "https://www.d1ev.com/newsflash/320322",
     "https://www.d1ev.com/newsflash/320321",
-    "https://www.d1ev.com/newsflash/320319"
+    "https://www.d1ev.com/newsflash/320319",
+    "https://www.d1ev.com/newsflash/320352",
+    "https://www.d1ev.com/newsflash/320353",
+    "https://www.d1ev.com/newsflash/320347",
+    "https://www.d1ev.com/newsflash/320345",
+    "https://www.d1ev.com/newsflash/320344",
+    "https://www.d1ev.com/newsflash/320342",
+    "https://www.d1ev.com/newsflash/320340",
+    "https://www.d1ev.com/newsflash/320334",
+    "https://www.d1ev.com/newsflash/320351",
+    "https://www.d1ev.com/newsflash/320350",
+    "https://www.d1ev.com/newsflash/320349",
+    "https://www.d1ev.com/newsflash/320348",
+    "https://www.d1ev.com/newsflash/320346",
+    "https://www.d1ev.com/newsflash/320343",
+    "https://www.d1ev.com/newsflash/320341",
+    "https://www.d1ev.com/newsflash/320339",
+    "https://www.d1ev.com/newsflash/320338",
+    "https://www.d1ev.com/newsflash/320337",
+    "https://www.d1ev.com/newsflash/320336",
+    "https://www.d1ev.com/newsflash/320335"
   ],
   "newsHistory": [
-    {
-      "url": "https://www.d1ev.com/newsflash/319742",
-      "title": "空客前8月高危漏洞达65个，AI让攻击者最快1小时下手",
-      "source": "第一电动",
-      "pushedAt": 1797664849001
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319738",
-      "title": "美国再将47个实体列入实体清单 打击AI芯片违规转运",
-      "source": "第一电动",
-      "pushedAt": 1797664849001
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319737",
-      "title": "OpenAI联合Etched优化Kimi、DeepSeek推理，解码性能最高提升116%",
-      "source": "第一电动",
-      "pushedAt": 1797664849001
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319736",
-      "title": "OpenAI撤回安全团队汇报架构调整 研究主管重新直接负责安全团队",
-      "source": "第一电动",
-      "pushedAt": 1797664849001
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319734",
-      "title": "腾讯WorkBuddy接入阿里Qwen4-Max，2.4万亿参数原生视觉大模型上线",
-      "source": "第一电动",
-      "pushedAt": 1797664849001
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319732",
-      "title": "研究称记者用AI写稿提速7.6% 但信源减少读者互动降温",
-      "source": "第一电动",
-      "pushedAt": 1797664849001
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319731",
-      "title": "OpenAI电脑操控AI迎来开源平替：DiveMakeup纯Go语言打造，内存仅30MB",
-      "source": "第一电动",
-      "pushedAt": 1797664849001
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319730",
-      "title": "Anthropic出手：Claude下一代Opus将屏蔽大模型预训练研究",
-      "source": "第一电动",
-      "pushedAt": 1797664849001
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319727",
-      "title": "特斯拉申请瑞士Robotaxi商标，自动驾驶网约车要进欧洲了",
-      "source": "第一电动",
-      "pushedAt": 1797664849001
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319726",
-      "title": "2027考研今日开考，347万考生赴考，教育部严防AI作弊",
-      "source": "第一电动",
-      "pushedAt": 1797664849001
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319725",
-      "title": "Anthropic研究员为AI证明风波道歉：一半是我错，一半是Claude的错",
-      "source": "第一电动",
-      "pushedAt": 1797664849001
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319722",
-      "title": "谷歌10亿美元和解后仍不放开AI开关，EFF推扩展帮用户屏蔽AI概览",
-      "source": "第一电动",
-      "pushedAt": 1797664849001
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319715",
-      "title": "AI帮找回BitLocker密钥！华硕笔记本重置BIOS后被锁 靠GPT-6.3Astra成功开机",
-      "source": "第一电动",
-      "pushedAt": 1797664849001
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319711",
-      "title": "地平线余凯炮轰智驾过度营销：46%用户因此不信任智驾",
-      "source": "第一电动",
-      "pushedAt": 1797664849001
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319728",
-      "title": "特斯拉美国官网改版：Model 3/Y各版本独立展示，买车更好比了",
-      "source": "第一电动",
-      "pushedAt": 1797664849001
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319741",
-      "title": "DeepSeek开源3FS新版：日均服务超100万亿Token，存储规模达1EiB",
-      "source": "第一电动",
-      "pushedAt": 1797664849001
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319740",
-      "title": "尊界V800制动踏板支架断裂调查通报：设计缺陷致瞬时过载断裂，三款车型召回25321辆",
-      "source": "第一电动",
-      "pushedAt": 1797664849001
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319739",
-      "title": "Meta开源30B多模态模型MuseGlimmer1.5，消费级显卡就能跑",
-      "source": "第一电动",
-      "pushedAt": 1797664849001
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319735",
-      "title": "Anthropic英国员工人均薪酬超千万，一年翻倍",
-      "source": "第一电动",
-      "pushedAt": 1797664849001
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319733",
-      "title": "尊界V800支架断裂调查结果公布，江淮召回25321辆致歉",
-      "source": "第一电动",
-      "pushedAt": 1797664849001
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319729",
-      "title": "短道速滑世界冠军韩天宇成启境第10000位车主，喜提启境GX7",
-      "source": "第一电动",
-      "pushedAt": 1797664849001
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319724",
-      "title": "Claude两款模型突发故障约51分钟 官方称已修复",
-      "source": "第一电动",
-      "pushedAt": 1797664849001
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319723",
-      "title": "谷歌Gemini Helium模型追平Claude Opus 5.5，单项成本仅三分之一",
-      "source": "第一电动",
-      "pushedAt": 1797664849001
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319721",
-      "title": "文远知行右舵版Robotaxi启动量产，首批投放新加坡和中国香港",
-      "source": "第一电动",
-      "pushedAt": 1797664849001
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319720",
-      "title": "尊界V800制动踏板支架断裂召回方案公布：免费更换并赠2万积分",
-      "source": "第一电动",
-      "pushedAt": 1797664849001
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319719",
-      "title": "江淮汽车召回尊界S800等三款车型 共计超2.5万辆",
-      "source": "第一电动",
-      "pushedAt": 1797664849001
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319718",
-      "title": "尊界V800制动踏板断裂调查结果公布：结构强度设计存在问题",
-      "source": "第一电动",
-      "pushedAt": 1797664849001
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319717",
-      "title": "吉利雷诺合资公司推出F20混动总成 纯电车可轻松改混动",
-      "source": "第一电动",
-      "pushedAt": 1797664849001
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319716",
-      "title": "ChatGPT语音控制登陆Windows，Plus用户每周可免费体验1小时",
-      "source": "第一电动",
-      "pushedAt": 1797664849001
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319714",
-      "title": "三部门通报尊界V800制动踏板支架断裂调查结论",
-      "source": "第一电动",
-      "pushedAt": 1797664849001
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319713",
-      "title": "Anthropic CEO批科技圈掌门人：不可或缺的CEO凌驾于法律之上",
-      "source": "第一电动",
-      "pushedAt": 1797664849001
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319712",
-      "title": "尊界V800制动踏板支架断裂调查结论公布 江淮汽车设计缺陷将召回",
-      "source": "第一电动",
-      "pushedAt": 1797664849001
-    },
     {
       "url": "https://www.d1ev.com/newsflash/319760",
       "title": "蔚来ET5T上市27.88万起 中大型旅行车续航805km",
@@ -5589,6 +5397,126 @@
       "title": "查尔斯三世警告：新技术潜力无穷，但绝不能盖过人性之光",
       "source": "第一电动",
       "pushedAt": 1798258354066
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/320352",
+      "title": "通用汽车联手谷歌打造新一代车载AI助手，2027款凯迪拉克LYRIQ首发搭载",
+      "source": "第一电动",
+      "pushedAt": 1798287570367
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/320353",
+      "title": "坦克300首次OTA推送：MasterAgent大模型上车，新增苹果CarPlay",
+      "source": "第一电动",
+      "pushedAt": 1798287570367
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/320347",
+      "title": "华为云通过首批智算云服务安全评估 大模型防火墙误报率低于0.01%",
+      "source": "第一电动",
+      "pushedAt": 1798287570367
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/320345",
+      "title": "全球存储芯片今年暴涨300%，高盛预警涨价潮向电脑手机传导",
+      "source": "第一电动",
+      "pushedAt": 1798287570367
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/320344",
+      "title": "韩国四分之一出版社被大宗订单买书训练AI，多数人没察觉",
+      "source": "第一电动",
+      "pushedAt": 1798287570367
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/320342",
+      "title": "英国AI天气预报模型升级：预报误差降低约13%，小尺度天气细节更精准",
+      "source": "第一电动",
+      "pushedAt": 1798287570367
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/320340",
+      "title": "AI自己改自己真能越改越强？7款大模型实测：5轮后成绩全涨，30轮后集体卡壳",
+      "source": "第一电动",
+      "pushedAt": 1798287570367
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/320334",
+      "title": "纽约市长出手：租房广告禁用AI生成内容",
+      "source": "第一电动",
+      "pushedAt": 1798287570367
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/320351",
+      "title": "腾势N8第1万辆正式下线，售价26.99万元起",
+      "source": "第一电动",
+      "pushedAt": 1798287570367
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/320350",
+      "title": "比亚迪第3000座闪充高速站落成，明年再建3000座覆盖全国服务区",
+      "source": "第一电动",
+      "pushedAt": 1798287570367
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/320349",
+      "title": "地平线CEO余凯回应为何不造车：贪多不是给自己找麻烦嘛",
+      "source": "第一电动",
+      "pushedAt": 1798287570367
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/320348",
+      "title": "马斯克点赞！22万块GB300训Grok，成本估算最高19亿美元",
+      "source": "第一电动",
+      "pushedAt": 1798287570367
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/320346",
+      "title": "我国日均词元调用量超1200万亿 词元入选年度国内词",
+      "source": "第一电动",
+      "pushedAt": 1798287570367
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/320343",
+      "title": "2027年我国深化全国一体化数据市场建设 破解公共数据供不出难题",
+      "source": "第一电动",
+      "pushedAt": 1798287570367
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/320341",
+      "title": "日本放宽无人驾驶车硬件要求，Cybercab入市障碍扫除",
+      "source": "第一电动",
+      "pushedAt": 1798287570367
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/320339",
+      "title": "560B参数开源多模态模型来了！灵3.3-flash支持百万上下文，幻觉率降四成",
+      "source": "第一电动",
+      "pushedAt": 1798287570367
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/320338",
+      "title": "比亚迪第3000座闪充高速站落成，覆盖294条高速",
+      "source": "第一电动",
+      "pushedAt": 1798287570367
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/320337",
+      "title": "OPPO小布2026年回答150亿次提问、办事42亿次",
+      "source": "第一电动",
+      "pushedAt": 1798287570367
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/320336",
+      "title": "比亚迪第3000座高速闪充站落成，超额50%完成年度目标",
+      "source": "第一电动",
+      "pushedAt": 1798287570367
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/320335",
+      "title": "经纬恒润签约印度Minda，联手开拓印度智能驾驶市场",
+      "source": "第一电动",
+      "pushedAt": 1798287570367
     }
   ],
   "lastUpdated": "2026-12-26"
