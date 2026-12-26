@@ -1,12 +1,5 @@
 {
   "pushedUrls": [
-    "https://www.d1ev.com/newsflash/317841",
-    "https://www.d1ev.com/newsflash/317837",
-    "https://www.d1ev.com/newsflash/317833",
-    "https://www.d1ev.com/newsflash/317832",
-    "https://www.d1ev.com/newsflash/317825",
-    "https://www.d1ev.com/newsflash/317824",
-    "https://www.d1ev.com/newsflash/317863",
     "https://www.d1ev.com/newsflash/317864",
     "https://www.d1ev.com/newsflash/317879",
     "https://www.d1ev.com/newsflash/317877",
@@ -1999,165 +1992,16 @@
     "https://www.d1ev.com/newsflash/320338",
     "https://www.d1ev.com/newsflash/320337",
     "https://www.d1ev.com/newsflash/320336",
-    "https://www.d1ev.com/newsflash/320335"
+    "https://www.d1ev.com/newsflash/320335",
+    "https://www.d1ev.com/newsflash/320359",
+    "https://www.d1ev.com/newsflash/320360",
+    "https://www.d1ev.com/newsflash/320358",
+    "https://www.d1ev.com/newsflash/320357",
+    "https://www.d1ev.com/newsflash/320356",
+    "https://www.d1ev.com/newsflash/320355",
+    "https://www.d1ev.com/newsflash/320354"
   ],
   "newsHistory": [
-    {
-      "url": "https://www.d1ev.com/newsflash/319760",
-      "title": "蔚来ET5T上市27.88万起 中大型旅行车续航805km",
-      "source": "第一电动",
-      "pushedAt": 1797688130474
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319759",
-      "title": "蔚来全新ET5T亮相：车长5米轴距3米，升格中大型旅行车，续航805km",
-      "source": "第一电动",
-      "pushedAt": 1797688130474
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319755",
-      "title": "腾势Z月底上市！纽北圈速6分50秒964，1604马力1.96秒破百",
-      "source": "第一电动",
-      "pushedAt": 1797688130474
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319752",
-      "title": "月之暗面首款Flash模型KimiK3.2Flash曝光：1M上下文+视觉视频推理",
-      "source": "第一电动",
-      "pushedAt": 1797688130474
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319748",
-      "title": "腾势Z 12月底上市 预售68万元起 纽北圈速6分50秒964",
-      "source": "第一电动",
-      "pushedAt": 1797688130474
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319747",
-      "title": "腾势Z本月底上市，纽北圈速6分50秒拿下量产电车第一",
-      "source": "第一电动",
-      "pushedAt": 1797688130474
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319746",
-      "title": "现代与通用联合新车平台开发告吹，北美电动商用货车项目终止",
-      "source": "第一电动",
-      "pushedAt": 1797688130474
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319761",
-      "title": "蔚来全新ET5T升级中大型旅行车 27.88万起预订 最高续航805公里",
-      "source": "第一电动",
-      "pushedAt": 1797688130474
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319754",
-      "title": "GPT-6.3Astra登顶AI经营评测榜，估值73596美元为第二名5.7倍",
-      "source": "第一电动",
-      "pushedAt": 1797688130474
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319753",
-      "title": "米哈游高明静：AI已深度融入游戏生产全流程，但无法取代人的灵感",
-      "source": "第一电动",
-      "pushedAt": 1797688130474
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319750",
-      "title": "长安马自达第7万辆新能源整车发运出海 覆盖欧洲澳洲等市场",
-      "source": "第一电动",
-      "pushedAt": 1797688130474
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319749",
-      "title": "韩国全民AI上线三天下载120万次，日均活跃用户63万",
-      "source": "第一电动",
-      "pushedAt": 1797688130474
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319743",
-      "title": "DeepSeek公开V4大模型KV缓存实测数据：命中率超97%，3FS集群规模达1EiB",
-      "source": "第一电动",
-      "pushedAt": 1797688130474
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319758",
-      "title": "蔚来ET5T全球高端旅行车前三，换代增后驱版配三激光雷达",
-      "source": "第一电动",
-      "pushedAt": 1797688130474
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319751",
-      "title": "欧盟工业加速器法案获欧洲议会通过 最快2027年落地",
-      "source": "第一电动",
-      "pushedAt": 1797688130474
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319744",
-      "title": "美国最大电网运营商警告：最早2027年夏季或轮流停电",
-      "source": "第一电动",
-      "pushedAt": 1797688130474
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319757",
-      "title": "蔚来第100条加电风景线贯通G331，2027年再建1000座换电站",
-      "source": "第一电动",
-      "pushedAt": 1797688130474
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319756",
-      "title": "世界人工智能合作组织进入实体化运行新阶段 首任秘书长获任命",
-      "source": "第一电动",
-      "pushedAt": 1797688130474
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319745",
-      "title": "东风奕境注册资本增至55亿，首款车交付破万",
-      "source": "第一电动",
-      "pushedAt": 1797688130474
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319766",
-      "title": "马斯克：二手特斯拉价格快速上涨，部分车型或超新车原价",
-      "source": "第一电动",
-      "pushedAt": 1797703216781
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319764",
-      "title": "蔚来全新ET5T上市17.08万起 车长超5米标配102度电池",
-      "source": "第一电动",
-      "pushedAt": 1797703216781
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319762",
-      "title": "蔚来全新ET5T上市27.88万起 王自如火速下单称卖爆",
-      "source": "第一电动",
-      "pushedAt": 1797703216781
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319765",
-      "title": "Anthropic开源Rattle编程语言 专为大模型写代码设计 可验证至字节层面",
-      "source": "第一电动",
-      "pushedAt": 1797703216781
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319768",
-      "title": "胖东来1.3亿采购310辆坦克700开始到货，员工福利再升级",
-      "source": "第一电动",
-      "pushedAt": 1797703216781
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319767",
-      "title": "蔚来明年要新增1000座换电站 换电县县通安排上了",
-      "source": "第一电动",
-      "pushedAt": 1797703216781
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/319763",
-      "title": "尊界V800踏板断裂调查公布 江淮召回2.5万辆并致歉",
-      "source": "第一电动",
-      "pushedAt": 1797703216781
-    },
     {
       "url": "https://www.d1ev.com/newsflash/319772",
       "title": "OpenAI最强大模型被曝能还原碎纸文件、猜手机解锁密码",
@@ -5517,7 +5361,49 @@
       "title": "经纬恒润签约印度Minda，联手开拓印度智能驾驶市场",
       "source": "第一电动",
       "pushedAt": 1798287570367
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/320359",
+      "title": "8.39万起全系1.5T+8155芯片 奇瑞全新艾瑞泽7将于12月28日上市",
+      "source": "第一电动",
+      "pushedAt": 1798310121535
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/320360",
+      "title": "卡普空明确表态：游戏创意环节由人类完成，AI仅用于查错等辅助工作",
+      "source": "第一电动",
+      "pushedAt": 1798310121535
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/320358",
+      "title": "李在明力推主权AI：外国服务随时可能断供，韩国必须自主",
+      "source": "第一电动",
+      "pushedAt": 1798310121535
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/320357",
+      "title": "蔚来萤火虫第11万台交付达成，距首批交付仅20个月",
+      "source": "第一电动",
+      "pushedAt": 1798310121535
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/320356",
+      "title": "雷军送车主亲笔签名照 上百辆小米车黑河极寒冬测",
+      "source": "第一电动",
+      "pushedAt": 1798310121535
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/320355",
+      "title": "享界S9/S9T首批入选北京智能网联汽车保险试点 辅助驾驶出险不计理赔次数",
+      "source": "第一电动",
+      "pushedAt": 1798310121535
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/320354",
+      "title": "小米SU7 Ultra 2027年二季度发布，三电机1138kW，最高车速318km/h",
+      "source": "第一电动",
+      "pushedAt": 1798310121535
     }
   ],
-  "lastUpdated": "2026-12-26"
+  "lastUpdated": "2026-12-27"
 }
