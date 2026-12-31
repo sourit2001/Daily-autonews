@@ -1,16 +1,5 @@
 {
   "pushedUrls": [
-    "https://www.d1ev.com/newsflash/317924",
-    "https://www.d1ev.com/newsflash/317922",
-    "https://www.d1ev.com/newsflash/317920",
-    "https://www.d1ev.com/newsflash/318014",
-    "https://www.d1ev.com/newsflash/318000",
-    "https://www.d1ev.com/newsflash/317990",
-    "https://www.d1ev.com/newsflash/318022",
-    "https://www.d1ev.com/newsflash/318020",
-    "https://www.d1ev.com/newsflash/318016",
-    "https://www.d1ev.com/newsflash/318009",
-    "https://www.d1ev.com/newsflash/318004",
     "https://www.d1ev.com/newsflash/317998",
     "https://www.d1ev.com/newsflash/317996",
     "https://www.d1ev.com/newsflash/317995",
@@ -1999,15 +1988,20 @@
     "https://www.d1ev.com/newsflash/320462",
     "https://www.d1ev.com/newsflash/320460",
     "https://www.d1ev.com/newsflash/320458",
-    "https://www.d1ev.com/newsflash/320457"
+    "https://www.d1ev.com/newsflash/320457",
+    "https://www.d1ev.com/newsflash/320477",
+    "https://www.d1ev.com/newsflash/320476",
+    "https://www.d1ev.com/newsflash/320475",
+    "https://www.d1ev.com/newsflash/320473",
+    "https://www.d1ev.com/newsflash/320471",
+    "https://www.d1ev.com/newsflash/320470",
+    "https://www.d1ev.com/newsflash/320469",
+    "https://www.d1ev.com/newsflash/320468",
+    "https://www.d1ev.com/newsflash/320474",
+    "https://www.d1ev.com/newsflash/320472",
+    "https://www.d1ev.com/newsflash/320467"
   ],
   "newsHistory": [
-    {
-      "url": "https://www.d1ev.com/newsflash/320123",
-      "title": "文远知行Robotaxi进军伦敦，欧洲首次驶入右舵市场",
-      "source": "第一电动",
-      "pushedAt": 1798064958114
-    },
     {
       "url": "https://www.d1ev.com/newsflash/320174",
       "title": "2027款极氪001预售24日开启 标配900V+兆瓦智充 限量蝙蝠侠套装",
@@ -3915,6 +3909,72 @@
       "title": "特斯拉上海工厂2026年第100万辆整车下线，累计突破500万辆",
       "source": "第一电动",
       "pushedAt": 1798657088728
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/320477",
+      "title": "奔驰AMG GT SUV实测充电功率达737kW，14分钟补能111kWh",
+      "source": "第一电动",
+      "pushedAt": 1798678168941
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/320476",
+      "title": "理想芯片子公司再获2亿投资 投后估值168亿",
+      "source": "第一电动",
+      "pushedAt": 1798678168941
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/320475",
+      "title": "英伟达获AI浸没式冷却专利：旋转喷嘴精准点杀服务器热点",
+      "source": "第一电动",
+      "pushedAt": 1798678168941
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/320473",
+      "title": "Meta首席AI官汪滔称人类太愚蠢 事后道歉称言论错误",
+      "source": "第一电动",
+      "pushedAt": 1798678168941
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/320471",
+      "title": "微软首席开发者布道师：AI代写代码让我对软件彻底失去兴趣",
+      "source": "第一电动",
+      "pushedAt": 1798678168941
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/320470",
+      "title": "理想芯片子公司再获2亿输血，杭州经韬部分行权，剩余3亿失效",
+      "source": "第一电动",
+      "pushedAt": 1798678168941
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/320469",
+      "title": "谷歌AI模型代码被盗后 Anthropic也称挫败多起入侵企图",
+      "source": "第一电动",
+      "pushedAt": 1798678168941
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/320468",
+      "title": "明年买新能源车最高补2万还减税1.5万，皮卡也能享",
+      "source": "第一电动",
+      "pushedAt": 1798678168941
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/320474",
+      "title": "百万粉丝汽车博主损害小米汽车商品声誉获刑一年八个月并处罚金十万元",
+      "source": "第一电动",
+      "pushedAt": 1798678168941
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/320472",
+      "title": "开发者质疑GPT-6.3Astra模型被降智 相同提示词12天后输出明显变差",
+      "source": "第一电动",
+      "pushedAt": 1798678168941
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/320467",
+      "title": "特斯拉上海工厂年产首破百万辆，平均每天造2747台车",
+      "source": "第一电动",
+      "pushedAt": 1798678168941
     }
   ],
   "lastUpdated": "2026-12-31"
