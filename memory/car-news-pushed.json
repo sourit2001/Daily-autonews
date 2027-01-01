@@ -1,8 +1,5 @@
 {
   "pushedUrls": [
-    "https://www.d1ev.com/newsflash/318323",
-    "https://www.d1ev.com/newsflash/318322",
-    "https://www.d1ev.com/newsflash/318321",
     "https://www.d1ev.com/newsflash/318317",
     "https://www.d1ev.com/newsflash/318316",
     "https://www.d1ev.com/newsflash/318311",
@@ -1999,63 +1996,12 @@
     "https://www.d1ev.com/newsflash/320592",
     "https://www.d1ev.com/newsflash/320591",
     "https://www.d1ev.com/newsflash/320590",
-    "https://www.d1ev.com/newsflash/320589"
+    "https://www.d1ev.com/newsflash/320589",
+    "https://www.d1ev.com/newsflash/320640",
+    "https://www.d1ev.com/newsflash/320641",
+    "https://www.d1ev.com/newsflash/320639"
   ],
   "newsHistory": [
-    {
-      "url": "https://www.d1ev.com/newsflash/320309",
-      "title": "蔚来乐道L70谍照曝光：车顶配激光雷达，有望采用全新设计",
-      "source": "第一电动",
-      "pushedAt": 1798227129261
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/320312",
-      "title": "Perplexity圣诞送大礼：付费用户白拿10万美元编程额度",
-      "source": "第一电动",
-      "pushedAt": 1798227129261
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/320311",
-      "title": "FlymeAuto累计搭载量破400万台，覆盖超50款量产车型",
-      "source": "第一电动",
-      "pushedAt": 1798227129261
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/320310",
-      "title": "神龙汽车武汉工厂将投产国产Jeep 对标热门越野车型",
-      "source": "第一电动",
-      "pushedAt": 1798227129261
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/320308",
-      "title": "日产向本田丰田求注资，在华销量暴跌67%急寻救命钱",
-      "source": "第一电动",
-      "pushedAt": 1798227129261
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/320307",
-      "title": "阿维塔T09定档12月29日发布，四激光雷达+超千匹混动",
-      "source": "第一电动",
-      "pushedAt": 1798227129261
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/320306",
-      "title": "京东PC端上线语音支付功能 说话就能付款",
-      "source": "第一电动",
-      "pushedAt": 1798227129261
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/320305",
-      "title": "DeepSeek搜索API上线图片搜索：支持以文搜图和以图搜图",
-      "source": "第一电动",
-      "pushedAt": 1798227129261
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/320304",
-      "title": "智谱ZCode送出圣诞大礼：GLM-5.4每人可领1亿Token",
-      "source": "第一电动",
-      "pushedAt": 1798227129261
-    },
     {
       "url": "https://www.d1ev.com/newsflash/320314",
       "title": "马斯克：SpaceX用22万块GB300，20天训练3.6T循环模型",
@@ -3903,7 +3849,25 @@
       "title": "蔚来2026年全年交付404451台创新高，同比增长24.1%",
       "source": "第一电动",
       "pushedAt": 1798813551505
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/320640",
+      "title": "AI攻击暴增91倍，网络安全公司拒接新单，专家称今年是最后一个平静年份",
+      "source": "第一电动",
+      "pushedAt": 1798840540196
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/320641",
+      "title": "奕境曾清林谈L3标准：先把L2辅助驾驶做好做稳",
+      "source": "第一电动",
+      "pushedAt": 1798840540196
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/320639",
+      "title": "2026车市成绩单出炉：比亚迪460万辆夺冠，零跑破百万领跑新势力",
+      "source": "第一电动",
+      "pushedAt": 1798840540196
     }
   ],
-  "lastUpdated": "2027-01-01"
+  "lastUpdated": "2027-01-02"
 }
