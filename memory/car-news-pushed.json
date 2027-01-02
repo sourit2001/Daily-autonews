@@ -1,11 +1,5 @@
 {
   "pushedUrls": [
-    "https://www.d1ev.com/newsflash/318327",
-    "https://www.d1ev.com/newsflash/318325",
-    "https://www.d1ev.com/newsflash/318324",
-    "https://www.d1ev.com/newsflash/318319",
-    "https://www.d1ev.com/newsflash/318315",
-    "https://www.d1ev.com/newsflash/318314",
     "https://www.d1ev.com/newsflash/318313",
     "https://www.d1ev.com/newsflash/318312",
     "https://www.d1ev.com/newsflash/318308",
@@ -1999,129 +1993,15 @@
     "https://www.d1ev.com/newsflash/320653",
     "https://www.d1ev.com/newsflash/320652",
     "https://www.d1ev.com/newsflash/320651",
-    "https://www.d1ev.com/newsflash/320649"
+    "https://www.d1ev.com/newsflash/320649",
+    "https://www.d1ev.com/newsflash/320666",
+    "https://www.d1ev.com/newsflash/320665",
+    "https://www.d1ev.com/newsflash/320667",
+    "https://www.d1ev.com/newsflash/320664",
+    "https://www.d1ev.com/newsflash/320663",
+    "https://www.d1ev.com/newsflash/320662"
   ],
   "newsHistory": [
-    {
-      "url": "https://www.d1ev.com/newsflash/320352",
-      "title": "通用汽车联手谷歌打造新一代车载AI助手，2027款凯迪拉克LYRIQ首发搭载",
-      "source": "第一电动",
-      "pushedAt": 1798287570367
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/320353",
-      "title": "坦克300首次OTA推送：MasterAgent大模型上车，新增苹果CarPlay",
-      "source": "第一电动",
-      "pushedAt": 1798287570367
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/320347",
-      "title": "华为云通过首批智算云服务安全评估 大模型防火墙误报率低于0.01%",
-      "source": "第一电动",
-      "pushedAt": 1798287570367
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/320345",
-      "title": "全球存储芯片今年暴涨300%，高盛预警涨价潮向电脑手机传导",
-      "source": "第一电动",
-      "pushedAt": 1798287570367
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/320344",
-      "title": "韩国四分之一出版社被大宗订单买书训练AI，多数人没察觉",
-      "source": "第一电动",
-      "pushedAt": 1798287570367
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/320342",
-      "title": "英国AI天气预报模型升级：预报误差降低约13%，小尺度天气细节更精准",
-      "source": "第一电动",
-      "pushedAt": 1798287570367
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/320340",
-      "title": "AI自己改自己真能越改越强？7款大模型实测：5轮后成绩全涨，30轮后集体卡壳",
-      "source": "第一电动",
-      "pushedAt": 1798287570367
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/320334",
-      "title": "纽约市长出手：租房广告禁用AI生成内容",
-      "source": "第一电动",
-      "pushedAt": 1798287570367
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/320351",
-      "title": "腾势N8第1万辆正式下线，售价26.99万元起",
-      "source": "第一电动",
-      "pushedAt": 1798287570367
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/320350",
-      "title": "比亚迪第3000座闪充高速站落成，明年再建3000座覆盖全国服务区",
-      "source": "第一电动",
-      "pushedAt": 1798287570367
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/320349",
-      "title": "地平线CEO余凯回应为何不造车：贪多不是给自己找麻烦嘛",
-      "source": "第一电动",
-      "pushedAt": 1798287570367
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/320348",
-      "title": "马斯克点赞！22万块GB300训Grok，成本估算最高19亿美元",
-      "source": "第一电动",
-      "pushedAt": 1798287570367
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/320346",
-      "title": "我国日均词元调用量超1200万亿 词元入选年度国内词",
-      "source": "第一电动",
-      "pushedAt": 1798287570367
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/320343",
-      "title": "2027年我国深化全国一体化数据市场建设 破解公共数据供不出难题",
-      "source": "第一电动",
-      "pushedAt": 1798287570367
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/320341",
-      "title": "日本放宽无人驾驶车硬件要求，Cybercab入市障碍扫除",
-      "source": "第一电动",
-      "pushedAt": 1798287570367
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/320339",
-      "title": "560B参数开源多模态模型来了！灵3.3-flash支持百万上下文，幻觉率降四成",
-      "source": "第一电动",
-      "pushedAt": 1798287570367
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/320338",
-      "title": "比亚迪第3000座闪充高速站落成，覆盖294条高速",
-      "source": "第一电动",
-      "pushedAt": 1798287570367
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/320337",
-      "title": "OPPO小布2026年回答150亿次提问、办事42亿次",
-      "source": "第一电动",
-      "pushedAt": 1798287570367
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/320336",
-      "title": "比亚迪第3000座高速闪充站落成，超额50%完成年度目标",
-      "source": "第一电动",
-      "pushedAt": 1798287570367
-    },
-    {
-      "url": "https://www.d1ev.com/newsflash/320335",
-      "title": "经纬恒润签约印度Minda，联手开拓印度智能驾驶市场",
-      "source": "第一电动",
-      "pushedAt": 1798287570367
-    },
     {
       "url": "https://www.d1ev.com/newsflash/320359",
       "title": "8.39万起全系1.5T+8155芯片 奇瑞全新艾瑞泽7将于12月28日上市",
@@ -3861,7 +3741,43 @@
       "title": "比亚迪2026年全年狂卖453万辆，12月乘用车销量逼近48万",
       "source": "第一电动",
       "pushedAt": 1798887739120
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/320666",
+      "title": "小鹏MONA旅行车谍照首曝：头灯造型首次露出，预计2027年一季度发布",
+      "source": "第一电动",
+      "pushedAt": 1798912109366
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/320665",
+      "title": "小鹏MONA旅行车谍照首曝，头灯造型首次露出，有望2027年Q1发布",
+      "source": "第一电动",
+      "pushedAt": 1798912109366
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/320667",
+      "title": "OpenAI改变AI科研方式，AI自主漫游竟证出黎曼猜想",
+      "source": "第一电动",
+      "pushedAt": 1798912109366
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/320664",
+      "title": "特斯拉2026年交付183.6万辆创新高，单季首破50万辆大关",
+      "source": "第一电动",
+      "pushedAt": 1798912109366
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/320663",
+      "title": "特斯拉Q4交付首破50万辆 全年183.6万辆刷新纪录",
+      "source": "第一电动",
+      "pushedAt": 1798912109366
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/320662",
+      "title": "李斌东北考察充换电设施，点赞比亚迪闪充建得快体验好",
+      "source": "第一电动",
+      "pushedAt": 1798912109366
     }
   ],
-  "lastUpdated": "2027-01-02"
+  "lastUpdated": "2027-01-03"
 }
