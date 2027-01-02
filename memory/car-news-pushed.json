@@ -1,12 +1,5 @@
 {
   "pushedUrls": [
-    "https://www.d1ev.com/newsflash/318317",
-    "https://www.d1ev.com/newsflash/318316",
-    "https://www.d1ev.com/newsflash/318311",
-    "https://www.d1ev.com/newsflash/318310",
-    "https://www.d1ev.com/newsflash/318309",
-    "https://www.d1ev.com/newsflash/318307",
-    "https://www.d1ev.com/newsflash/318305",
     "https://www.d1ev.com/newsflash/318303",
     "https://www.d1ev.com/newsflash/318302",
     "https://www.d1ev.com/newsflash/318320",
@@ -1999,15 +1992,16 @@
     "https://www.d1ev.com/newsflash/320589",
     "https://www.d1ev.com/newsflash/320640",
     "https://www.d1ev.com/newsflash/320641",
-    "https://www.d1ev.com/newsflash/320639"
+    "https://www.d1ev.com/newsflash/320639",
+    "https://www.d1ev.com/newsflash/320648",
+    "https://www.d1ev.com/newsflash/320646",
+    "https://www.d1ev.com/newsflash/320645",
+    "https://www.d1ev.com/newsflash/320644",
+    "https://www.d1ev.com/newsflash/320643",
+    "https://www.d1ev.com/newsflash/320642",
+    "https://www.d1ev.com/newsflash/320647"
   ],
   "newsHistory": [
-    {
-      "url": "https://www.d1ev.com/newsflash/320314",
-      "title": "马斯克：SpaceX用22万块GB300，20天训练3.6T循环模型",
-      "source": "第一电动",
-      "pushedAt": 1798242006090
-    },
     {
       "url": "https://www.d1ev.com/newsflash/320318",
       "title": "奇瑞联合四家中日企业造纯电K-Car，首车明年春季日本上市",
@@ -3867,6 +3861,48 @@
       "title": "2026车市成绩单出炉：比亚迪460万辆夺冠，零跑破百万领跑新势力",
       "source": "第一电动",
       "pushedAt": 1798840540196
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/320648",
+      "title": "卫报收录AI时代40个行话 从智能体到刷词元全解读",
+      "source": "第一电动",
+      "pushedAt": 1798856550894
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/320646",
+      "title": "AI热潮带火律师生意：美国律所营收大涨，律师工时创新高",
+      "source": "第一电动",
+      "pushedAt": 1798856550894
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/320645",
+      "title": "马斯克放话：Grok5不限制研究竞品AI，同行就该互相帮助",
+      "source": "第一电动",
+      "pushedAt": 1798856550894
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/320644",
+      "title": "长安汽车2026年交付255.39万辆 新能源海外销量双双破百万",
+      "source": "第一电动",
+      "pushedAt": 1798856550894
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/320643",
+      "title": "美众议院议长热门人选呼吁暂停AI研发：先停下来",
+      "source": "第一电动",
+      "pushedAt": 1798856550894
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/320642",
+      "title": "纽约州新法上路：前沿AI重大安全事故须72小时内上报",
+      "source": "第一电动",
+      "pushedAt": 1798856550894
+    },
+    {
+      "url": "https://www.d1ev.com/newsflash/320647",
+      "title": "MG全系车型2月起取消无门槛置换补贴，改为常规置换补贴",
+      "source": "第一电动",
+      "pushedAt": 1798856550894
     }
   ],
   "lastUpdated": "2027-01-02"
